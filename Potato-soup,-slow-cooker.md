@@ -1,3 +1,5 @@
+By me! And I think someone else on the internet, but I don't recall who...
+
 Serves a couple people for one meal, or a couple meals for one.
 
 ## Ingredients:
