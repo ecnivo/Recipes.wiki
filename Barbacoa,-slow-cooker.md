@@ -1,4 +1,4 @@
-By me! And that slow cooker book at home.
+_By me! And that slow cooker book at home._
 
 Serves one for a couple meals. Or a couple people for one meal.
 
