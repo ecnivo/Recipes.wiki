@@ -1,4 +1,4 @@
-_By Sophisticated Gourmet, inspiration by Babish+Dan D'Souza, modifications by me._
+_By Sophisticated Gourmet, inspiration by Babish+Dan Souza, modifications by me._
 
 Makes 8, supposedly.
 
