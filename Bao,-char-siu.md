@@ -1,6 +1,6 @@
 _By Woks of Life._
 
-Makes 12 buns.
+Makes 10 buns.
 
 ## Ingredients
 Dough/buns:
