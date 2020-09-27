@@ -23,7 +23,7 @@ Filling:
 * 2 t sesame oil
 * 1 t dark soy sauce
 * 1/2 t chicken boullion powder
-* 1.5 c diced Chinese roast pork (consider making extra char siu!)
+* 3 c diced Chinese roast pork
 
 ## Steps
 1. Combine yeast + water + oil.
@@ -33,6 +33,16 @@ Filling:
 
 Make filling:
 
-5. 
+5. Stir-fry the finely-chopped onion in a frying pan.
+6. Add sugar, oyster sauce, sesame oil, and dark soy. Stir, cook until bubbly.
+7. Add chicken stock and flour (or boullion powder), and thicken. 
+8. Stir in roast pork. Let it cool.
 
-> Incomplete!
+Go back to the dough:
+
+9. After it's rested, add baking powder, and possibly a bit of extra water (1-2 t) to help incorporate.
+10. Knead until smooth, let rest 15 minutes.
+11. Cut 10 of 2x2 inch parchment squares, and prepare steamer.
+12. Divide dough into 10 pieces, then roll out into a 4-inch disc, with a bulge in the middle.
+13. Add 2 T filling and pleat the buns closed in a circular pattern. (look up a video!)
+14. Merge a bun and parchment. Steam for 12 minutes per batch.
