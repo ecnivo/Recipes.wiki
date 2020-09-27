@@ -22,7 +22,7 @@ Makes 8, supposedly.
     For better browning and crisping, optionally add: 1/4 c sugar, and 1 T baking soda.
 
 5. Also meanwhile, **grease** two baking sheets, and preheat an oven to 425F, with a water pan below to help steam.
-6. With **floured fingers**, form bagel shapes (either by punching a hole, or rolling a longer rope together).
+6. With **floured fingers**, form bagel shapes by rolling each dough ball into a disc, then rolled into a rope, then joining the ends of the rope. See Dan Souza from ATK.
 
     Each bagel should be approximately 100g
 
