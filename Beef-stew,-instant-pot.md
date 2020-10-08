@@ -9,19 +9,19 @@ Serves one person for 4ish meals, or 4 people for one meal.
 * 2 ribs of celery, coarse-chopped
 * 227 g box of mushrooms, each quartered
 * 2 garlic cloves, smashed
-
+----
 * 1.5 lb beef, cubed (brisket, chuck roast, "stewing beef", whatever's cheap.)
 * 3 strips thickest bacon _(optional)_
 * 2 T oil _(or not, use reserved bacon fat)_
-
+----
 * 300 ml red wine, preferably cheap
 * 300 ml broth, preferably beef (water works here too!)
-
+----
 * 1/2 t dried basil
 * 1/2 t dried oregano
 * 2 T Worcestershire sauce
 * S&P
-
+----
 * 4 T cornstarch
 
 ## Steps
