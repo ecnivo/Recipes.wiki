@@ -10,7 +10,7 @@ https://thewoksoflife.com/spicy-beijing-lamb-skewers-yangrou-chuan/
 * 1 tablespoon oil
 * bamboo skewers (soaked in water for at least an hour (to prevent them from burning on the grill), or use metal skewers
 
-Instructions
+## Instructions
 1. Take your chops and simply remove the meat from the bone and cut into small chunks. Don't trim any of the fat from the lamb. This is what's going to give you the flavor you're looking for. Put the lamb in a mixing bowl.
 2. In a mortar and pestle (or spice grinder), add the cumin, cumin seeds, chili flakes, and salt. Pound it all together, cracking the chili flakes and cumin seeds into smaller pieces (you want it to be coarse, not a fine powder). 
 3. Add about half of the spices (the other half will be used for sprinkling after the lamb finishes cooking) to the lamb along with the oil and mix everything together.
