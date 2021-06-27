@@ -1,6 +1,7 @@
 # Milk Bread / Brioche (Japanese)
 
 _By Joshua Weissman_
+
 Makes 9 x 75g buns (or one big loaf)
 
 ## Ingredients:
