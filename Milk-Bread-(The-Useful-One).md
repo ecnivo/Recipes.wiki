@@ -1,0 +1,23 @@
+_By Woks of Life, modifications by me._
+
+Makes one loaf, or 4 large buns.
+
+## Ingredients
+* 205g half and half (10% cream, but 18% is possible... the original recipe equates to 15% fat)
+* 1 egg, beaten, divided (half for bread, half for egg-wash)
+* 30g granulated white sugar
+* 285g AP flour
+* 6g yeast
+* 3g salt
+
+## Steps
+1. Mix ingredients and machine-knead for 15 minutes, or by hand until a gorgeously taut ball is formed. 
+2. Proof for 1 hour or 1.5x size
+3. Punch down, and shape into desired shape. Burger buns are around 100g, or place in parchment-lined loaf pan. Cover with cloth.
+4. Preheat oven to 375F (convection is preferred!)
+5. Proof 1 hour more or until crowned (loaf) or expanded 1.5-2x size (buns)
+6. Use the other half of beaten egg to egg-wash the loaf/buns. **Don't forget to slash**, and optionally top with sesame seeds.
+7. Bake for 10 minutes at 375F.
+8. Keeping the door closed, lower the temperature to 350F.
+9. Bake for additional 10 minutes (buns) or 15 minutes (loaf) -- be careful not to over-bake, as the inside can get dry. If not convection, 5 minutes extra may be needed.
+10. After removing from oven, let cool on a wire rack to reduce sogginess. 
