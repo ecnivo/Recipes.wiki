@@ -30,8 +30,8 @@ Serves one person for 3-ish meals, or 4 people for one meal.
 
 7. Roast the pork for 20 minutes.
 8. Flip the pork, rotate the pan 180 degrees, return to oven.
-9. Roast 15 more minutes. (now total 45 minutes)
-10. Combine leftover marinade with honey and water. 
-11. Baste the pork, return to oven. 
-12. Roast another 5 minutes to "crisp up" the pork. _CAUTION: BURNING IS LIKELY, MONITOR CAREFULLY_
+9. Roast 12-15 more minutes. (now total 45 minutes), or until very lightly charred.
+10. Optional: combine leftover marinade with honey and water. 
+11. Optional: Baste the pork, return to oven. 
+12. Optional: Roast another 5 minutes to "crisp up" the pork. _CAUTION: BURNING IS LIKELY, MONITOR CAREFULLY_
 13. Rest 10 minutes, then serve.
