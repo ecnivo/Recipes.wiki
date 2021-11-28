@@ -6,10 +6,10 @@ _By me!_
 
 ~~Roll around in said mixture. Bake for 20 minutes.~~
 
-4. Make a mixture of oil, rosemary, minced garlic, salt, pepper.
+4. Make a mixture of oil, rosemary, minced garlic, salt, pepper. Season the potatoes (toss in a large-ish bowl).
 5. Prep boneless / skin-optional chicken thighs: 
     
       oil, paprika, cayenne, chopped onion. Mix and toss.
 
-      Place next to the potatoes. Mix with the potatoes (unsticking them).
-6. Bake 15 minutes. Flip/mix. Bake 15 more minutes. (30 minutes total)
+      Place next to the potatoes.
+6. Bake 15 minutes. Flip/mix. Bake 15 more minutes. (30 minutes minimum)
