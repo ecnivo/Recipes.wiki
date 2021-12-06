@@ -1,6 +1,6 @@
 _By Su! with mods by me_
 
-Makes one bowl (serves 2).
+Makes one large bowl or two smol bowls (ramekin-sized).
 
 ## Ingredients
 * Two eggs
