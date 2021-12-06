@@ -13,5 +13,5 @@ Makes one bowl (serves 2).
 2. Add water in 2:1 ratio to egg volume
 3. Add splooshes of various mix-ins for flavour
 4. Cover the bowl and place in steamer.
-5. Steam for 10-15 minutes (larger bowls need longer time!) If it's jiggly (like jello) it's done.
+5. Steam for 10-14 minutes (larger bowls need longer time!) If it's jiggly (like jello) it's done.
 6. Add toppings.
