@@ -5,8 +5,8 @@ Makes one bowl (serves 2).
 ## Ingredients
 * Two eggs
 * Boiled water, cooled to room temperature
-* Salt / white pepper / sesame oil / soy sauce
-* Sesame seeds / chopped scallion
+* Salt / white pepper / sesame oil / soy sauce (mix-ins)
+* Sesame seeds / chopped scallion / sesame oil / soy sauce / dried shrimps (toppings)
 
 ## Steps
 1. Whisk eggs. Start steamer boiling.
