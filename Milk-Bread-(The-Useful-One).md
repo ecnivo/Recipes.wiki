@@ -7,8 +7,8 @@ Makes one loaf, or 4 large buns.
 * 1 egg, beaten, divided (half for bread, half for egg-wash)
 * 30g granulated white sugar
 * 285g AP flour
-* 6g yeast
-* 3g salt
+* 6g yeast (about 1/2 tbsp)
+* 3g salt (about 3/4 tsp)
 
 ## Steps
 1. Mix ingredients and machine-knead for 15 minutes, or by hand until a gorgeously taut ball is formed. 
