@@ -5,9 +5,9 @@ Makes 2 baguettes.
 
 ## Ingredients
 * 240g water
-* 7g salt
-* 2g yeast
-* 9g honey
+* 7g salt (about 4/3 tsp)
+* 2g yeast (about 2/3 tsp)
+* 9g honey (about 2/3 tbsp)
 * 333g flour
 
 ## Special Equipment
