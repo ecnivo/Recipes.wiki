@@ -5,7 +5,7 @@ Makes one large bowl or two smol bowls (ramekin-sized).
 ## Ingredients
 * Two eggs
 * Boiled water, cooled to room temperature
-* Salt / white pepper / sesame oil / soy sauce (mix-ins)
+* Salt / Chinese cooking wine / sesame oil / soy sauce / ~~white pepper~~ (mix-ins)
 * Sesame seeds / chopped scallion / sesame oil / soy sauce / dried shrimps (toppings)
 
 ## Steps
