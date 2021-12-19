@@ -7,22 +7,27 @@ Makes about 3 sheet trays' worth
 * 4 g salt (1.25 tsp)
 * 4 g baking soda (0.75 tsp)
 
+-
 
 * 113 g butter (browned)
 * 56 g butter (cold)
 
+-
 
 * 200 g packed brown sugar
 * 50 g granulated sugar
 
+-
 
 * 1 egg
 * 2 yolks
 * 2 tsp vanilla 
 
+-
 
 * 170 g roughly chopped chocolate (preferably dark, off a bar)
 
+-
 
 * Salt, for sprinkling
 
