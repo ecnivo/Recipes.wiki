@@ -19,6 +19,8 @@ Makes about 3 sheet trays' worth
 
 * 170 g roughly chopped chocolate (preferably dark, off a bar)
 
+* Salt, for sprinkling
+
 ## Special equipment
 2-4 Tbsp or so cookie scoop
 
@@ -30,6 +32,6 @@ Makes about 3 sheet trays' worth
 5. Mix in eggs and vanilla.
 6. Mix in chopped chocolate and salt/flour/baking soda. Don't overmix, else develop gluten. Place bowl in fridge.
 7. Meanwhile, prepare baking sheets with parchment.
-8. Scoop mixture onto baking sheets, spaced minimum 2 inches between centers. 
+8. Scoop mixture onto baking sheets, spaced minimum 2 inches between centers. Sprinkle with the fanciest salt you can muster.
 9. Bake 7-10 minutes. Let cool slightly, then place on wire rack.
 10. Store at room temp for up to 5 days.
