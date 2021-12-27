@@ -2,7 +2,7 @@
 
 _By Joshua Weissman_
 
-_**Uh, this is not recommended anymore. See "The Useful One" for a pillowier / softer loaf. **_
+**_Uh, this is not recommended anymore. See "The Useful One" for a pillowier / softer loaf._**
 
 Makes 9 x 75g buns (or one big loaf)
 
