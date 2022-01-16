@@ -8,6 +8,7 @@ Makes 1 loaf.
 * 1 tsp baking soda
 * 0.5 tsp salt
 * 0.5 tsp cinnamon
+* 0.25 tsp nutmeg
 ### Wet
 * 0.5 cup butter/veg oil
 * 0.5 cup / 150 g brown sugar
