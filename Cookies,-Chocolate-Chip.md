@@ -1,6 +1,10 @@
 _By Bon Appetit, with mods by me_
 
 Makes about 3 sheet trays' worth
+(At 2 Tbsp scoops, that's about 18-20)
+
+## Health warning
+Each 2 Tbsp cookie (approximately 4 inches in diameter) contains around 15 ± 2 grams of sugar. Try not to eat more than one per day.
 
 ## Ingredients
 * 200 g flour
@@ -32,7 +36,7 @@ Makes about 3 sheet trays' worth
 * Salt, for sprinkling
 
 ## Special equipment
-2-4 Tbsp or so cookie scoop
+2 Tbsp or so cookie scoop
 
 ## Steps
 1. Mix salt / flour / baking soda. Set aside.
@@ -40,8 +44,11 @@ Makes about 3 sheet trays' worth
 3. Let brown butter cool, and add cold butter in (should not sizzle). 
 4. Mix in sugars. The mixture should be like wet sand. _Tip: 200 g brown sugar is approximately 1 cup of white sugar + 2 Tbsp of molasses)_
 5. Mix in eggs and vanilla.
-6. Mix in chopped chocolate and salt/flour/baking soda. Don't overmix, else develop gluten. Place bowl in fridge.
+6. Mix in chopped chocolate and salt/flour/baking soda. Don't overmix, else develop gluten. Optionally, place bowl in fridge.
 7. Meanwhile, prepare baking sheets with parchment.
-8. Scoop mixture onto baking sheets, spaced minimum 2 inches between centers. Sprinkle with the fanciest salt you can muster.
-9. Bake 7-10 minutes. Let cool slightly, then place on wire rack.
+8. Scoop mixture onto baking sheets, spaced minimum 4 inches between centers. Sprinkle with the fanciest salt you can muster.
+    
+    Note: 2 Tbsp scoops make huge cookies
+
+9. Bake 7-10 minutes (un-fridged) or 10-14 minutes (fridged). Let cool slightly, then place on wire rack.
 10. Store at room temp for up to 5 days.
