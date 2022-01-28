@@ -30,8 +30,8 @@ Place a rack in center of oven; preheat to 325°. Grease bottom and sides of a 9
 
 Whisk 1⅓ cups all-purpose flour, 1¼ cups granulated sugar, 1¾ tsp. baking powder, ¼ tsp. baking soda, and 1¼ tsp. kosher salt in a large bowl. 
 
-_Note: if you wish to create different flavours for each layer, now is a good time to split the "cake mix" before sifting in cocoa. A matcha substitute has been tested, with 2 Tbsp matcha powder + 2 Tbsp flour for one layer, and 1/4 cup cocoa powder for the second layer._
-Sift ½ cup cocoa powder into bowl, then whisk to combine.
+_Note: if you wish to create different flavours for each layer, now is a good time to split the "cake mix" before sifting in cocoa. A matcha substitute has been tested, with 2 Tbsp matcha powder + 1/4 cup (34g) flour for one layer, and 1/4 cup cocoa powder for the second layer._
+**_Sift_** ½ cup cocoa powder into bowl, then whisk to combine.
 
 Whisk 2 large eggs, ¾ cup vegetable oil, and 1 tsp. vanilla extract in a medium bowl until well combined and creamy, about 30 seconds. Using a spatula, mix egg mixture into dry ingredients until fully incorporated. It will be thick and pasty.
 
