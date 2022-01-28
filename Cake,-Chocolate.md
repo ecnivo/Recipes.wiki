@@ -15,7 +15,7 @@ https://www.bonappetit.com/recipe/easiest-chocolate-birthday-cake
 
 * 1.2g = ¼ tsp. baking soda
 
-* 9g = 1½ tsp. kosher salt, divided
+* 7.5g = 1¼ tsp. kosher salt, divided
 
 * 96g = ½ cup unsweetened cocoa powder
 
