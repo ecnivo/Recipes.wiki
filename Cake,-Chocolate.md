@@ -15,7 +15,7 @@ https://www.bonappetit.com/recipe/easiest-chocolate-birthday-cake
 
 * 1.2g = ¼ tsp. baking soda
 
-* 7.5g = 1¼ tsp. kosher salt, divided
+* 7.5g = 1¼ tsp. kosher salt
 
 * 96g = ½ cup unsweetened cocoa powder
 
@@ -23,7 +23,7 @@ https://www.bonappetit.com/recipe/easiest-chocolate-birthday-cake
 
 * 238g = 1 cup milk
 
-* 7.6g = 1¾ tsp. vanilla extract, divided
+* 5g = 1 tsp. vanilla extract
 
 ## Instructions
 Place a rack in center of oven; preheat to 325°. Grease bottom and sides of a 9" round cake pan with vegetable oil. Line bottom of pan with parchment paper, smoothing to eliminate air bubbles.
@@ -46,3 +46,10 @@ Bake cake, turning pan halfway through, until a cake tester (or toothpick!) inse
 Transfer to a wire rack and let cake cool in pan.
 
 Caution: this cake rises SIGNIFICANTLY.
+
+## Decorating
+
+* 478g = 2 cups of heavy cream
+* 133g = 2/3 cups sugar
+
+Beat to stiff peaks. It's _crucial_ to place the cake round centered on the lazy susan. Recommended tools: bench scraper to get flat sides and flat top. Flat tops of each layer before stacking more on top.
