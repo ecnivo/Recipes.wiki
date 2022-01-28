@@ -5,25 +5,25 @@ Makes 2x 8 inch cake layers
 https://www.bonappetit.com/recipe/easiest-chocolate-birthday-cake
 
 ## Ingredients
-* ¾ cup vegetable oil, plus more for pan
+* 163g = ¾ cup vegetable oil, plus more for pan
 
-* 1⅓ cups all-purpose flour
+* 160g = 1⅓ cups all-purpose flour
 
-* 1¼ cups granulated sugar
+* 250g = 1¼ cups granulated sugar
 
-* 1¾ tsp. baking powder
+* 8g = 1¾ tsp. baking powder
 
-* ¼ tsp. baking soda
+* 1.2g = ¼ tsp. baking soda
 
-* 1½ tsp. kosher salt, divided
+* 9g = 1½ tsp. kosher salt, divided
 
-* ½ cup unsweetened cocoa powder
+* 96g = ½ cup unsweetened cocoa powder
 
 * 2 large eggs
 
-* 1 cup milk
+* 238g = 1 cup milk
 
-* 1¾ tsp. vanilla extract, divided
+* 7.6g = 1¾ tsp. vanilla extract, divided
 
 ## Instructions
 Place a rack in center of oven; preheat to 325°. Grease bottom and sides of a 9" round cake pan with vegetable oil. Line bottom of pan with parchment paper, smoothing to eliminate air bubbles.
@@ -39,6 +39,10 @@ Warm 1 cup milk in a small saucepan over medium heat until it comes to just a ba
 
 Immediately transfer batter to prepared pan. Tap pan a few times on work surface to encourage some of the bubbles to escape.
 
-Bake cake, turning pan halfway through, until a cake tester (or toothpick!) inserted into the center of cake comes out clean, 40–50 minutes.** NO CONVECTION** Transfer to a wire rack and let cake cool in pan.
+Bake cake, turning pan halfway through, until a cake tester (or toothpick!) inserted into the center of cake comes out clean, 40–50 minutes. 
+
+**_NO CONVECTION_** 
+
+Transfer to a wire rack and let cake cool in pan.
 
 Caution: this cake rises SIGNIFICANTLY.
