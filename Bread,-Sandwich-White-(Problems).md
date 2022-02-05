@@ -1,6 +1,8 @@
 _By u/broomryderwon_
 [https://www.reddit.com/r/FoodPorn/comments/ll7b5a/comment/gnpx1qw/](https://www.reddit.com/r/FoodPorn/comments/ll7b5a/comment/gnpx1qw/)
 
+_There are some gummy / uncooked parts, yet most of the loaf is cooked. This recipe needs debugging._
+
 Makes 2 loaves.
 
 ## Ingredients
@@ -28,6 +30,3 @@ Makes 2 loaves.
 1. Remove from pans & place on wire racks. Brush with melted butter optionally.
 
 1. Let cool completely before slicing
-
-
-_This recipe is "untested"_
