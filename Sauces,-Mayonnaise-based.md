@@ -9,9 +9,9 @@ Makes one squeeze bottle's worth
 * 20g Sriracha sauce
 * 12g gochujang
 * 9g chili oil solids
-* 1 green onion, sliced
-* salt
-* sesame oil
+* 1 green onion, minced
+* salt, dash
+* sesame oil, a bit
 
 
 # "Burger Sauce" / Tangy Mayo
