@@ -12,6 +12,8 @@ Makes one 13-inch pizza (the pizza stone is 14 inches)
 
 ## Steps
 1. Combine everything, preferably in a bread machine, about 10-15 minutes. By hand works too. 
-2. Knead and form into taught dough ball.
-3. Refrigerator-proof at least 24h
-4. "Defrost" from refrigerator for 2h before baking
+1. Knead and form into taught dough ball.
+1. Refrigerator-proof at least 24h
+1. "Defrost" from refrigerator for 2h before baking
+1. Shape and top
+1. Bake at 500F for 12 minutes on preheated pizza stone.
