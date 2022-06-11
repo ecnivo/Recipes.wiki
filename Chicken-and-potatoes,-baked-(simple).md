@@ -13,3 +13,4 @@ _By me!_
 
       Place next to the potatoes.
 6. Bake 15 minutes. Flip/mix. Bake 15 more minutes. (30 minutes minimum)
+7. Optionally, throw in frozen vegetables, rolled in oil. They'll crisp up in 15 minutes. 
