@@ -7,7 +7,7 @@ Makes 12 I think?
 * 1 cup = 240 g water
 * 1 cup = 125 g flour
 
-* 
+-----
 
 * 1.5 Tbsp EVOO
 * 1.5 tsp salt
