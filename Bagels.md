@@ -9,6 +9,8 @@ Makes 8, supposedly.
 * 3.5 c / 440 g bread flour (ideally bread flour, but A/P works too in a pinch)
 * 1.5 t / 6 g salt
 
+***
+
 * 1 egg, whisked for egg wash
 * Optional toppings (see notes later)
 
