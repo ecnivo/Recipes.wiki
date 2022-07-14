@@ -44,3 +44,7 @@ Assembly:
 8. Proof another hour. Preheat 350F.
 9. Egg wash, then bake 30-40 minutes (non-convection)
 10. Let cool, cut!
+
+![](https://i.imgur.com/5hP8BBe.png)
+![](https://i.imgur.com/3gFOseI.jpg)
+![](https://i.imgur.com/MDXXnx3.png)
