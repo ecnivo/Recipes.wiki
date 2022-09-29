@@ -1,14 +1,14 @@
-_By me, recipe inspired by Babish https://basicswithbabish.co/basicsepisodes/2017/10/23/sauces-9w5tm-2njph_
+_By me (and me!), recipe inspired by Babish https://basicswithbabish.co/basicsepisodes/2017/10/23/sauces-9w5tm-2njph_
 
 _Also theory worth reading https://www.seriouseats.com/fresh-egg-pasta_
 
-Makes 2-3 portions.
+Makes one big portion or 1.5 smaller portions.
 
 ## Ingredients
-* AP flour (try with x% semolina?) (150g)
-* egg (1) or water (60g)
-* pinch of salt
-* glug of oil
+* 1 egg (~50g)
+* 100g (or 2x egg by mass) AP flour (try with x% semolina?)
+* 2g or 1/3 tsp or pinch of salt
+* 5g or about 1 tsp or glug of EVOO
 
 _Anywhere between 40-60% hydration_
 
