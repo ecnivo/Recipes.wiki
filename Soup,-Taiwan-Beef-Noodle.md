@@ -7,26 +7,18 @@ Serves 6ish
 * 4 garlic cloves
 * 2 scallions, in 2" lengths
 * 1 onion, sliced
-
-*
-
+---
 * 1/2 tomato, in wedges
 * 3 dried / fresh chilis, chopped
-
-* 
-
+---
 * 2 lb beef shank
-
-* 
-
+---
 * 1 Tbsp tomato paste
 * 2 Tbsp fermented bean paste / miso / dou ban jiang
 * 2 tsp sugar
 * 1/3 cup soy
 * 1/2 cup cooking wine
-
-*
-
+---
 * Spice sachet:
   * 3 star anise
   * 1 (Chinese) cinnamon stick
@@ -36,9 +28,7 @@ Serves 6ish
   * 1/2 tsp coriander
   * 1 Tbsp Sichuan / Szechuan peppercorns
   * 1/4 tsp 5-spice
-
-*
-
+---
 * Noodles (preferably fresh
 * Bok choys, quartered along longitudinal axis
 
