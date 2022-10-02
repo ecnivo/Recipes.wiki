@@ -1,9 +1,11 @@
 # Apps
 * Kenji's buttermilk biscuits https://www.seriouseats.com/the-food-lab-buttermilk-biscuits-recipe
 * Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
-* WOL's smashed cuke salad https://thewoksoflife.com/smashed-asian-cucumber-salad/#recipe
+* WOL's smashed cuke salad https://thewoksoflife.com/smashed-asian-cucumber-salad/#recipe (smash the cukes between two nested metal bowls)
 * WOL's cold tofu https://thewoksoflife.com/spicy-cold-tofu-liangban-dofu/#recipe
+* WOL's tomato egg drop soup https://thewoksoflife.com/tomato-egg-drop-soup/#recipe
 * WOL's steamed romaines https://thewoksoflife.com/cooked-lettuce-with-oyster-sauce-garlic/#recipe
+* JOC's pickled daikon/carrot salad https://www.justonecookbook.com/namasu-daikon-and-carrot-salad/
 
 # Mains
 * Kenji's shakshuka https://www.seriouseats.com/shakshuka-north-african-shirred-eggs-tomato-pepper-recipe
@@ -17,6 +19,8 @@
 * WOL's dan dan mian https://thewoksoflife.com/dan-dan-noodles/#recipe
 * WOL's mapo tofu https://thewoksoflife.com/ma-po-tofu-real-deal/#recipe
 * WOL's hot pots https://thewoksoflife.com/hot-pot/#recipe and https://thewoksoflife.com/tomato-hot-pot-beef/#recipe
+* WOl's egg-tomato stir fry https://thewoksoflife.com/stir-fried-tomato-and-egg/#recipe
+* WOL's steamed scallops with glass noodles https://thewoksoflife.com/steamed-scallops-noodles/#recipes
 * WOL's Taiwanese braised pork rice https://thewoksoflife.com/rou-zao-fan-taiwanese-braised-minced-pork/#recipe
 * WOL's beef onion stir fry https://thewoksoflife.com/beef-onion-stir-fry/#recipe
 * WOL's pork and glass noodle soup https://thewoksoflife.com/glass-noodles-pork-napa-cabbage/#recipe
@@ -26,13 +30,14 @@
 
 # Desserts
 * RTE's profiteroles https://www.recipetineats.com/profiteroles/
-* Babish's dalgona https://www.bingingwithbabish.com/recipes/dalgona-squid-games
+* Babish's dalgona https://youtu.be/XXnlVlkkkxM
 * WOL's HK milk tea https://thewoksoflife.com/hong-kong-milk-tea/#recipes
 * Hungry Huy's boba https://www.hungryhuy.com/how-to-cook-tapioca-pearls/
 * JOC's swiss roll https://www.justonecookbook.com/matcha-swiss-roll/
+* JOC's Japanese cheesecake https://www.justonecookbook.com/souffle-japanese-cheesecake/
 * Red House Spice's ginger milk https://redhousespice.com/ginger-milk-curd/
-* Cheesecake
 * Oatmeal raisin cookies
 
 # Etc
-* Woks of Life's chili oil https://thewoksoflife.com/how-to-make-chili-oil/
+* WOL's chili oil https://thewoksoflife.com/how-to-make-chili-oil/
+* WOL's ginger/scallion oil https://thewoksoflife.com/raw-ginger-scallion-oil/
