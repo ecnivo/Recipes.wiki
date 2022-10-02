@@ -9,7 +9,7 @@ Makes as much as you want it to, I guess.
 * 1/2 Tbsp black pepper
 * 1 tsp oregano
 
--
+---
 
 * 1.5 Tbsp lemon juice
 * 1/4 cup EVOO
@@ -20,7 +20,7 @@ Makes as much as you want it to, I guess.
 * 60g feta cheese
 
 ## Steps
-1. Mix first part of ingredients (up to oregano) and marinate minimum 12 hours.
+1. Mix first part of ingredients (above the line) and marinate minimum 12 hours.
 2. Preheat 425F (convection preferred) next day
 3. Set wings on a wire rack, in a baking pan.
 4. Mix remaining ingredients (dressing/sauce).
