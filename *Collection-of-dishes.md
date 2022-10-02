@@ -1,0 +1,28 @@
+# Apps
+* Kenji's buttermilk biscuits https://www.seriouseats.com/the-food-lab-buttermilk-biscuits-recipe
+* Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
+* WOL's smashed cuke salad https://thewoksoflife.com/smashed-asian-cucumber-salad/#recipe
+* WOL's cold tofu https://thewoksoflife.com/spicy-cold-tofu-liangban-dofu/#recipe
+* WOL's steamed romaines https://thewoksoflife.com/cooked-lettuce-with-oyster-sauce-garlic/#recipe
+
+# Mains
+* Kenji's shakshuka https://www.seriouseats.com/shakshuka-north-african-shirred-eggs-tomato-pepper-recipe
+* Kenji's miso-soy salmon https://www.seriouseats.com/miso-glazed-salmon-in-the-toaster-oven-recipe
+* Kenji's vegetarian mushroom risotto https://www.seriouseats.com/pressure-cooker-mushroom-risotto-recipe
+* Kenji's halal-cart chicken / Shawarma chicken https://www.seriouseats.com/serious-eats-halal-cart-style-chicken-and-rice-white-sauce-recipe
+* Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
+* Babish's Aglio e Olio https://www.bingingwithbabish.com/recipes/2017/5/4/aglioeolio
+* Babish's garlic shrimp https://www.seriouseats.com/spanish-style-garlic-shrimp-gambas-al-ajillo-recipe
+* WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
+* WOL's dan dan mian https://thewoksoflife.com/dan-dan-noodles/#recipe
+* WOL's mapo tofu https://thewoksoflife.com/ma-po-tofu-real-deal/#recipe
+* WOL's hot pots https://thewoksoflife.com/hot-pot/#recipe and https://thewoksoflife.com/tomato-hot-pot-beef/#recipe
+* WOL's Taiwanese braised pork rice https://thewoksoflife.com/rou-zao-fan-taiwanese-braised-minced-pork/#recipe
+* WOL's beef onion stir fry https://thewoksoflife.com/beef-onion-stir-fry/#recipe
+* WOL's pork and glass noodle soup https://thewoksoflife.com/glass-noodles-pork-napa-cabbage/#recipe
+* JOC's grilled saury https://www.justonecookbook.com/grilled-sanma/
+* JOC's japchae https://www.justonecookbook.com/japchae/
+* The Comestible's Green Goddess Bowl https://thecomestible.substack.com/p/chicken-and-sweet-potato-avocado
+
+# Etc
+* Woks of Life's chili oil https://thewoksoflife.com/how-to-make-chili-oil/
