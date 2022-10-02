@@ -1,4 +1,4 @@
-_By Babish, with notes by me_
+_By Babish (Kenji?), with notes by me_
 
 Makes 12 I think? 
 
