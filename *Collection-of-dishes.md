@@ -24,5 +24,15 @@
 * JOC's japchae https://www.justonecookbook.com/japchae/
 * The Comestible's Green Goddess Bowl https://thecomestible.substack.com/p/chicken-and-sweet-potato-avocado
 
+# Desserts
+* RTE's profiteroles https://www.recipetineats.com/profiteroles/
+* Babish's dalgona https://www.bingingwithbabish.com/recipes/dalgona-squid-games
+* WOL's HK milk tea https://thewoksoflife.com/hong-kong-milk-tea/#recipes
+* Hungry Huy's boba https://www.hungryhuy.com/how-to-cook-tapioca-pearls/
+* JOC's swiss roll https://www.justonecookbook.com/matcha-swiss-roll/
+* Red House Spice's ginger milk https://redhousespice.com/ginger-milk-curd/
+* Cheesecake
+* Oatmeal raisin cookies
+
 # Etc
 * Woks of Life's chili oil https://thewoksoflife.com/how-to-make-chili-oil/
