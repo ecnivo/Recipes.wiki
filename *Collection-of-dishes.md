@@ -7,6 +7,7 @@
 * WOL's tomato egg drop soup https://thewoksoflife.com/tomato-egg-drop-soup/#recipe
 * WOL's steamed romaines https://thewoksoflife.com/cooked-lettuce-with-oyster-sauce-garlic/#recipe
 * JOC's pickled daikon/carrot salad https://www.justonecookbook.com/namasu-daikon-and-carrot-salad/
+* u/yellowjacquet's Garlic Eggplant and Crispy Tofu https://www.reddit.com/r/EatCheapAndHealthy/comments/xkc2r6/comment/ipd0d22/
 
 # Mains
 * Kenji's shakshuka https://www.seriouseats.com/shakshuka-north-african-shirred-eggs-tomato-pepper-recipe
