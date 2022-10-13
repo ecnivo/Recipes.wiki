@@ -1,6 +1,6 @@
 For dipping, or as a noodle sauce. 
 
-_By Woks of Life, with mods by me_
+_By Woks of Life https://thewoksoflife.com/peanut-sauce/#recipe, with mods by me_
 
 For a _lot_ of dip, or noodle mix for 2-3 portions.
 
