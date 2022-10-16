@@ -2,6 +2,7 @@
 * Kenji's buttermilk biscuits https://www.seriouseats.com/the-food-lab-buttermilk-biscuits-recipe
 * Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
 * Kenji's coleslaw https://www.seriouseats.com/creamy-cole-slaw
+* Kenji's mushroom soup https://www.seriouseats.com/easy-creamy-mushroom-soup-quick
 * WOL's smashed cuke salad https://thewoksoflife.com/smashed-asian-cucumber-salad/#recipe (smash the cukes between two nested metal bowls)
 * WOL's cold tofu https://thewoksoflife.com/spicy-cold-tofu-liangban-dofu/#recipe
 * WOL's tomato egg drop soup https://thewoksoflife.com/tomato-egg-drop-soup/#recipe
