@@ -4,19 +4,12 @@ Serves 2-3
 
 ## Ingredients
 * 1/4 pound = 100g thick cut bacon
-
 * 2 ounces = 60g Parmesan or Romano cheese
-
 * 1 egg
-
 * 1 egg yolk
-
 * Ground black pepper
-
 * 1 clove garlic
-
 * 1/6 cup = 45g starchy pasta water
-
 * 8 ounces = 200g bucatini noodles 
 
 ## Steps
