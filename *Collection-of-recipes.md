@@ -43,5 +43,5 @@
 
 # Etc
 * WOL's chili oil https://thewoksoflife.com/how-to-make-chili-oil/
-* WOL's ginger/scallion oil https://thewoksoflife.com/raw-ginger-scallion-oil/
+* WOL's ginger/scallion sauce https://thewoksoflife.com/raw-ginger-scallion-oil/
 * Kenji's BBQ spice rub and sauce https://www.seriouseats.com/easy-basic-barbecue-rub-sauce-all-purpose-recipe
