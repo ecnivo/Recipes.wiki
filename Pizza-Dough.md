@@ -17,3 +17,15 @@ Makes one 13-inch pizza (the pizza stone is 14 inches)
 1. "Defrost" from refrigerator for 2h before baking
 1. Shape and top
 1. Bake at 500F for 12 minutes on preheated pizza stone.
+
+### Suggested toppings:
+* Cheese
+* Saucisse
+* Pineapple
+* Shrooms
+* Bacon
+* Onions
+* Bell pepps
+* Chicken (typ. leftovers)
+* Spinach
+* Pesto
