@@ -5,7 +5,7 @@ _Also theory worth reading https://www.seriouseats.com/fresh-egg-pasta_
 Makes one big portion or 1.5 smaller portions.
 
 ## Ingredients
-* 1 egg (~50g)
+* 1 egg (~50g) (alternatively, substitute with 40g water and 10g EVOO)
 * 100g (or 2x egg by mass) AP flour (try with x% semolina?)
 * 2g or 1/3 tsp or pinch of salt
 * 5g or about 1 tsp or glug of EVOO
