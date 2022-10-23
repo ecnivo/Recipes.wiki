@@ -11,3 +11,12 @@ Makes one large bowl. Feeds one FIM.
 * S&P
 * Oregano, fresh rosemary
 * Little bit of soy sauce and sesame oil
+
+## Steps
+1. Cube and mix.
+
+## Photos
+![](https://cdn.discordapp.com/attachments/886113058781556737/944696515245531156/PXL_20220219_204542177.jpg)
+![](https://cdn.discordapp.com/attachments/886113058781556737/944696515245531156/PXL_20220219_204542177.jpg)
+![](https://cdn.discordapp.com/attachments/886113058781556737/944696515245531156/PXL_20220219_204542177.jpg)
+![](https://cdn.discordapp.com/attachments/886113058781556737/996165635342090340/PXL_20220711_212629604.jpg)
