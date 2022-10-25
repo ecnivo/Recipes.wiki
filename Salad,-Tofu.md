@@ -12,6 +12,7 @@ Makes one large bowl. Feeds one FIM.
 * Black olives (apparently not optional)
 * S&P
 * Oregano, fresh rosemary
+* Feta, crumbled or cubed (optional)
 * Little bit of soy sauce and sesame oil
 
 ## Steps
