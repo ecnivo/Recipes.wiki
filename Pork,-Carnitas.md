@@ -11,13 +11,11 @@ Feeds 4? Or so?
 * 1 tsp cumin ground
 * 1 tsp coriander ground
 * 1 cup chicken broth
-
-*
-
+----------
 * 2 Tbsp paprika
 * 1/4 cup oil
 * Salt + pepper to taste
 
 ## Steps
 1. Mix first part and slow-cooker 4-6 hours (until tender)
-2. Shred, and fry with paprika, oil, and s+p.
+1. Shred, and fry with paprika, oil, and S&P.
