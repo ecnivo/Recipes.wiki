@@ -1,3 +1,5 @@
+Cooked, tested, and pretty good. Would make again.
+
 # Apps
 * Kenji's buttermilk biscuits https://www.seriouseats.com/the-food-lab-buttermilk-biscuits-recipe
 * Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
