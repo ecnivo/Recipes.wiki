@@ -3,7 +3,7 @@ _By Woks of Life, modifications by me._
 Makes one loaf, or 4 large buns.
 
 ## Ingredients
-* 205g half and half (10% cream, but 18% is possible... the original recipe equates to 15% fat)
+* 200g half and half (10% cream, but 18% is possible... the original recipe equates to 15% fat)
 * 1 egg, beaten, divided (half for bread, half for egg-wash)
 * 20-25g granulated white sugar
 * 285g AP flour
