@@ -6,7 +6,7 @@ Makes one loaf, or 4 large buns.
 * 200g half and half (10% cream, but 18% is possible... the original recipe equates to 15% fat)
 * 1 egg, beaten, divided (half for bread, half for egg-wash)
 * 20-25g granulated white sugar
-* 285g AP flour
+* 290g AP flour
 * 6g yeast (about 1/2 tbsp)
 * 3g salt (about 3/4 tsp)
 
