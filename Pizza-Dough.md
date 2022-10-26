@@ -16,7 +16,7 @@ Makes one 13-inch pizza (the pizza stone is 14 inches)
 1. Refrigerator-proof at least 24h
 1. "Defrost" from refrigerator for 2h before baking
 1. Shape and top
-1. Bake at 500F for 12 minutes on preheated pizza stone.
+1. Bake at 500F for 12 minutes on preheated pizza stone... or 13-15 minutes on cast iron
 
 ### Suggested toppings:
 * Cheese
