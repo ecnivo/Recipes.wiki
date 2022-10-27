@@ -1,6 +1,6 @@
 _By Kenji, with portion change by me_
 
-Makes one 13-inch pizza (the pizza stone is 14 inches)
+Makes one 13-inch pizza (the pizza stone is 14 inches) ... or 2x 10-inch pizzas
 
 ## Ingredients
 * 252g flour (preferably bread flour, AP works too)
