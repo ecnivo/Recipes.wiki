@@ -23,6 +23,7 @@ Cast iron pan (optional), rolling pin
 1. Preheat oven, and grease a cast iron pan.
 1. Arrange them cut-side-up in a "radial" pattern on a cast iron, and proof additional 1-1.5 hours (doubled in size).
 1. Egg wash; first, bake for 10 minutes at 375F w/ convection, then 10 more minutes at 350F non-convection (or until browned, careful not to burn them!)
+    Tip: if convection is unavailable, simply bake for 375F for 20-23 minutes.
 
 ![](https://cdn.discordapp.com/attachments/886113058781556737/1034977148278165504/unknown.png)
 ![](https://cdn.discordapp.com/attachments/886113058781556737/1034977148710158386/unknown.png)
