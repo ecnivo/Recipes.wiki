@@ -18,6 +18,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's vegetarian mushroom risotto https://www.seriouseats.com/pressure-cooker-mushroom-risotto-recipe
 * Kenji's halal-cart chicken / Shawarma chicken https://www.seriouseats.com/serious-eats-halal-cart-style-chicken-and-rice-white-sauce-recipe
 * Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
+* Serious Eats' Dr Pepper pulled pork https://www.seriouseats.com/slow-cooked-pulled-pork-dr-pepper-recipe
 * Babish's Aglio e Olio https://www.bingingwithbabish.com/recipes/2017/5/4/aglioeolio
 * Babish's garlic shrimp https://www.seriouseats.com/spanish-style-garlic-shrimp-gambas-al-ajillo-recipe
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
