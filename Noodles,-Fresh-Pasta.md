@@ -4,13 +4,17 @@ _Also theory worth reading https://www.seriouseats.com/fresh-egg-pasta_
 
 Makes one big portion or 1.5 smaller portions.
 
-## Ingredients
+## Ingredients (choose one of these two)
 * 1 egg (~50g) (alternatively, substitute with 40g water and 10g EVOO)
 * 100g (or 2x egg by mass) AP flour (try with x% semolina?)
 * 2g or 1/3 tsp or pinch of salt
 * 5g or about 1 tsp or glug of EVOO
+---
+* 100g AP flour
+* 40-45g water
+* 2g or 1/3 tsp or pinch of salt
 
-_Anywhere between 40-60% hydration_
+_Anywhere between 40-50% hydration_
 
 ## Steps
 
@@ -19,7 +23,7 @@ _Anywhere between 40-60% hydration_
     * Tip: start boiling the pasta water now if you wish to cook them immediately.
 1. Divide into servings. Take a piece, cover the others. Dust with flour, roughly flatten with a rolling pin. Feed through rollers at 1, the widest setting. Fold sheet into 3, roughly flatten, rotate 90deg and feed through rollers again (so that the fold lines become straight edges). Repeat if dough is not mostly rectangular. (This is lamination)
     * Tip: If dough is too thick, it'll tear while it gets fed through the rollers and there'll be stretch marks on the sheet. Laminate again. If dough is wayy too thick, rollers might refuse to eat it altogether.
-1. Decrease roller thickness by a notch. Feed sheet through 1-2 times, short side first. Dust with flour if dough becomes too tacky, though generally there shouldn't be any sticking to the rollers. Repeat until desired thickness (recommended 6-7).
+1. Decrease roller thickness by a notch. Feed sheet through 1-2 times, short side first. Dust with flour if dough becomes too tacky, though generally there shouldn't be any sticking to the rollers. Repeat until desired thickness (recommended 5-6).
     * Tip: Sheet will continue increasing in length as it gets thinner. If starting with a piece of dough rectangle that's already quite skinny, it'll become rather unwieldy... accept you'll have few strands of super long noods -- or chop sheet lengthwise in half.
     * Tip: Mistakes happen. Sometimes end of sheet will flop over, and the rollers will still eat it, and the sheet will have a doubled-over fold. Just don't be an idiot and stick your fingies in the rollers in a rescue attempt.
 1. Make medium-wide noods by running sheet through stand mixer pasta cutting attachment. Or slice sheets with sharp knife. Flour noodles liberally.
