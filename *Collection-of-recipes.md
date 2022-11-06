@@ -33,6 +33,7 @@ Cooked, tested, and pretty good. Would make again.
 * JOC's grilled saury https://www.justonecookbook.com/grilled-sanma/
 * JOC's japchae https://www.justonecookbook.com/japchae/
 * The Comestible's Green Goddess Bowl https://thecomestible.substack.com/p/chicken-and-sweet-potato-avocado
+* u/TheBigFalkowski's chicken potato corn chowder https://www.reddit.com/r/slowcooking/comments/uven3x/comment/i9kwgjn/
 
 # Desserts
 * RTE's profiteroles https://www.recipetineats.com/profiteroles/
