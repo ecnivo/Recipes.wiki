@@ -28,6 +28,6 @@ _Makes one loaf, or 4 burger buns_
 
 1. Optionally, egg-wash for better browning.
 
-1. Stick it in a convection-oven pre-heated to **350F for 30-35 minutes** or until light golden brown.
+1. Stick it in a convection-oven pre-heated to **350F for 30-35 minutes** or until light golden brown. Alternatively, use 375F non-convection.
 
 1. Cool on rack.
