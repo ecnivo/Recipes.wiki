@@ -1,14 +1,16 @@
 _By Josh Weissman, with corrections and modifications by me_ 
 [https://www.youtube.com/watch?v=lipLAgZkWN0](https://www.youtube.com/watch?v=lipLAgZkWN0)
 
+_Makes one loaf, or 4 burger buns_
+
 ## Ingredients
-* 3/4  cup    (125g) water
-* 1/2 cup    (175g) whole milk
-* 1 packet   (7g) yeast
-* 3 cups     (440g) bread flour (optionally: substitute 132g of total with whole wheat flour)
-* 1.5 tsp    (8g) fine sea salt
-* 1 tbsp    (12g) granulated sugar
-* 1.5 tbsp    (20g) unsalted butter, softened or cubed (optionally add up to 42g for extra buttery-ness); Optionally, substitute 20g EVOO instead
+* 75g water
+* 105 whole milk
+* 4g yeast
+* 265g bread flour (optionally: substitute 80g of total with whole wheat flour)
+* 5g salt
+* 7g granulated sugar
+* 12g unsalted butter, softened or cubed (optionally add up to 25g for extra buttery-ness); Optionally, substitute 1:1 with EVOO (12g)
 
 ## Steps
 
@@ -20,7 +22,7 @@ _By Josh Weissman, with corrections and modifications by me_
 
 1. Pull the dough out of the mixer, shape it into a tight ball, grease a bowl, drop the dough in, cover it and let it rise for 1-1.5 hours / doubled in size.
 
-1. Prepare 8 x 4 inch loaf pan (with parchment) and put the dough in. (Or don't... make it into whatever shape you need it for -- eg. burger buns are 100g each)
+1. Prepare 8 x 4 inch loaf pan (with parchment) and put the dough in. (Or don't... make it into whatever shape you need it for... eg. burger buns are 100g each)
 
 1. Roll it into a spiral-cross-section tube, drop it in the loaf pan, cover it with a damp towel and let it rise for another 45 minutes to 1.5 hours.
 
