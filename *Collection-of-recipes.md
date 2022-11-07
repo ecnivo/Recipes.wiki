@@ -32,6 +32,7 @@ Cooked, tested, and pretty good. Would make again.
 * WOL's pork and glass noodle soup https://thewoksoflife.com/glass-noodles-pork-napa-cabbage/#recipe
 * JOC's grilled saury https://www.justonecookbook.com/grilled-sanma/
 * JOC's japchae https://www.justonecookbook.com/japchae/
+* JOC's chicken curry https://www.justonecookbook.com/simple-chicken-curry/#wprm-recipe-container-59001
 * The Comestible's Green Goddess Bowl https://thecomestible.substack.com/p/chicken-and-sweet-potato-avocado
 * u/TheBigFalkowski's chicken potato corn chowder https://www.reddit.com/r/slowcooking/comments/uven3x/comment/i9kwgjn/
 
