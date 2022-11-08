@@ -5,12 +5,12 @@ _Makes one loaf, or 4 burger buns_
 
 ## Ingredients
 * 75g water
-* 105 whole milk
+* 105 milk
 * 4g yeast
-* 265g bread flour (optionally: substitute 80g of total with whole wheat flour)
+* 265g flour (optionally: substitute 80g of total with whole wheat flour)
 * 5g salt
-* 7g granulated sugar
-* 12g unsalted butter, softened or cubed (optionally add up to 25g for extra buttery-ness); Optionally, substitute 1:1 with EVOO (12g)
+* 7g sugar
+* 12g butter, softened or cubed (optionally add up to 25g for extra buttery-ness); Optionally, substitute 1:1 with EVOO (12g)
 
 ## Steps
 
