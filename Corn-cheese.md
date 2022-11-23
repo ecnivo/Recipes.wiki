@@ -24,4 +24,4 @@ https://www.maangchi.com/recipe/corn-cheese
 ## Special equipment
 Oven-proof pan (eg. cast iron)
 
-![]([Picture](https://media.discordapp.net/attachments/803289002026336347/1045091390180298783/PXL_20221123_213727428.jpg))
+![](https://media.discordapp.net/attachments/803289002026336347/1045091390180298783/PXL_20221123_213727428.jpg)
