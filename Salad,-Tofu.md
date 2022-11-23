@@ -5,9 +5,9 @@ _By @flightinstructormemes_
 Makes one large bowl. Feeds one FIM.
 
 ## Ingredients
-* Firm tofu
+* Firm tofu, cubed (optionally substitute with chicken)
 * Cucumber
-* Red peppers
+* Bell peppers
 * Cherry tomatoes
 * Black olives (apparently not optional)
 * S&P
