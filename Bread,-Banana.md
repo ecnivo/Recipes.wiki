@@ -10,10 +10,10 @@ Makes 1 loaf.
 * 0.5 tsp cinnamon
 * 0.25 tsp nutmeg
 ### Wet
-* 0.5 cup butter/veg oil
-* 0.5 cup / 150 g brown sugar
+* 1/2 cup butter/veg oil (113g butter)
+* 1/2 cup = 150 g brown sugar (alternatively, substitute 1/2 cup white sugar + 1/2 Tbsp molasses)
 * 2 eggs
-* 80 g yogurt or sour cream
+* 80 g yogurt or sour cream (reduce slightly if using veg oil)
 * 3 bananas, lots of brown spots extremely ripe
 * 1 tsp vanilla
 * (Optional) 100g mix-ins: nuts, dried fruit, chocolate chips
