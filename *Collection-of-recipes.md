@@ -28,6 +28,8 @@ Cooked, tested, and pretty good. Would make again.
 * WOl's egg-tomato stir fry https://thewoksoflife.com/stir-fried-tomato-and-egg/#recipe
 * WOL's steamed scallops with glass noodles https://thewoksoflife.com/steamed-scallops-noodles/#recipes
 * WOL's Taiwanese braised pork rice https://thewoksoflife.com/rou-zao-fan-taiwanese-braised-minced-pork/#recipe
+* WOL's pork belly kimchi rice bowl https://thewoksoflife.com/pork-belly-kimchi-bowls/#recipe
+* WOL's clay pot rice bowl https://thewoksoflife.com/hong-kong-style-clay-pot-rice/#recipe
 * WOL's beef onion stir fry https://thewoksoflife.com/beef-onion-stir-fry/#recipe
 * WOL's pork and glass noodle soup https://thewoksoflife.com/glass-noodles-pork-napa-cabbage/#recipe
 * JOC's grilled saury https://www.justonecookbook.com/grilled-sanma/
