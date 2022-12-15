@@ -1,4 +1,4 @@
-_By Victor Vitaly from Taste of Artisan_
+_By Victor Vitaly from Taste of Artisan, with portion change by me_
 [https://tasteofartisan.com/french-baguette-recipe/](https://tasteofartisan.com/french-baguette-recipe/)
 
 Makes 2 baguettes.
