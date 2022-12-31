@@ -5,6 +5,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
 * Kenji's coleslaw https://www.seriouseats.com/creamy-cole-slaw
 * Kenji's mushroom soup https://www.seriouseats.com/easy-creamy-mushroom-soup-quick
+* Serious Eat's ham and bean soup https://www.seriouseats.com/ham-and-bean-soup-recipe-5221025
 * WOL's smashed cuke salad https://thewoksoflife.com/smashed-asian-cucumber-salad/#recipe (smash the cukes between two nested metal bowls)
 * WOL's cold tofu https://thewoksoflife.com/spicy-cold-tofu-liangban-dofu/#recipe
 * WOL's tomato egg drop soup https://thewoksoflife.com/tomato-egg-drop-soup/#recipe
@@ -35,6 +36,7 @@ Cooked, tested, and pretty good. Would make again.
 * JOC's grilled saury https://www.justonecookbook.com/grilled-sanma/
 * JOC's japchae https://www.justonecookbook.com/japchae/
 * JOC's chicken curry https://www.justonecookbook.com/simple-chicken-curry/#wprm-recipe-container-59001
+* Budget Bytes' Red Beans Sausage and Rice https://www.budgetbytes.com/quickie-red-beans-and-rice/
 * The Comestible's Green Goddess Bowl https://thecomestible.substack.com/p/chicken-and-sweet-potato-avocado
 * u/TheBigFalkowski's chicken potato corn chowder https://www.reddit.com/r/slowcooking/comments/uven3x/comment/i9kwgjn/
 
