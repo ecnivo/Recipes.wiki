@@ -5,6 +5,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
 * Kenji's coleslaw https://www.seriouseats.com/creamy-cole-slaw
 * Kenji's mushroom soup https://www.seriouseats.com/easy-creamy-mushroom-soup-quick
+* Maangchi's Oi-muchim https://www.maangchi.com/recipe/oi-muchim
 * Serious Eat's ham and bean soup https://www.seriouseats.com/ham-and-bean-soup-recipe-5221025
 * WOL's smashed cuke salad https://thewoksoflife.com/smashed-asian-cucumber-salad/#recipe (smash the cukes between two nested metal bowls)
 * WOL's cold tofu https://thewoksoflife.com/spicy-cold-tofu-liangban-dofu/#recipe
@@ -22,6 +23,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
 * Serious Eats' Dr Pepper pulled pork https://www.seriouseats.com/slow-cooked-pulled-pork-dr-pepper-recipe
 * Babish's Aglio e Olio https://www.bingingwithbabish.com/recipes/2017/5/4/aglioeolio
+* Maangchi's Sundubu https://www.maangchi.com/recipe/sundubu-jjigae
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
 * WOL's dan dan mian https://thewoksoflife.com/dan-dan-noodles/#recipe
 * WOL's mapo tofu https://thewoksoflife.com/ma-po-tofu-real-deal/#recipe
