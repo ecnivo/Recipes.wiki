@@ -10,7 +10,7 @@ Serves 2-3
 * Ground black pepper
 * 1 clove garlic
 * 1/6 cup = 45g starchy pasta water
-* 8 ounces = 200g bucatini noodles 
+* 8 ounces = 200g noodles 
 
 ## Steps
 1. Whisk eggs, cheese, and black pepper
