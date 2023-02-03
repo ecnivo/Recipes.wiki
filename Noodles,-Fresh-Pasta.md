@@ -6,12 +6,12 @@ Makes one big portion or 1.5 smaller portions.
 
 ## Ingredients (choose one of these two)
 * 1 egg (~50g) (alternatively, substitute with 40g water and 10g EVOO)
-* 100g (or 2x egg by mass) AP flour (try with x% semolina?)
+* 110g (or ~2x egg by mass) AP flour (try with x% semolina?)
 * 2g or 1/3 tsp or pinch of salt
 * 5g or about 1 tsp or glug of EVOO
 ---
-* 100g AP flour
-* 40-45g water
+* 110-125g AP flour
+* 50g water
 * 2g or 1/3 tsp or pinch of salt
 
 _Anywhere between 40-50% hydration_
