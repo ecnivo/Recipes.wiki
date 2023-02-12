@@ -18,7 +18,7 @@ _Anywhere between 40-50% hydration_
 
 ## Steps
 
-1. Make well in pile of flour, add liquids, salt, oil and mix. Use the paddle attachment on speed #2 for 2-3 minutes. Finish (or start & finish) kneading by hand; aim for play-doh consistency, not wet sticky, not cracking dry. Form ball and cover so dough doesn't dry out.
+1. Make well in pile of flour, add liquids, salt, oil and mix. Use the paddle attachment on speed #2 for 2-3 minutes. Finish (or start & finish) kneading by hand; aim for play-doh consistency, not wet sticky, not cracking dry. Add water (1 tsp at a time) during kneading process if required. Form ball and cover so dough doesn't dry out.
 1. Optionally, rest 30min. Or not, Serious Eats didn't seem to find much difference.
     * Tip: start boiling the pasta water now if you wish to cook them immediately.
 1. Divide into servings. Take a piece, cover the others. Dust with flour, roughly flatten with a rolling pin. Feed through rollers at 1, the widest setting. Fold sheet into 3, roughly flatten, rotate 90deg and feed through rollers again (so that the fold lines become straight edges). Repeat if dough is not mostly rectangular. (This is lamination)
