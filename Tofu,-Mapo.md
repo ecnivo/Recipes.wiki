@@ -1,4 +1,4 @@
-_Inspired by Woks of Life_
+_Inspired by Woks of Life, with mods by me_
 
 Serves 2.
 
