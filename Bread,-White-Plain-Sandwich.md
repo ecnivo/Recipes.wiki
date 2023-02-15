@@ -31,3 +31,16 @@ _Makes one loaf, or 4 burger buns_
 1. Stick it in a convection-oven pre-heated to **350F for 30-35 minutes** or until light golden brown. Alternatively, use 375F non-convection.
 
 1. Cool on rack.
+
+##Cost
+Early 2023 pricing, Canadian dollars
+| Item                   	| Cost                 	|
+|------------------------	|----------------------	|
+| 75g water              	| Free                 	|
+| 105g milk              	| $5.50/4L = 15 cents  	|
+| 4g yeast               	| $7/1kg = 2.8 cents   	|
+| 265g flour             	| $24/20kg = 32 cents  	|
+| 5g salt                	| $1.10/kg = 1/2 cent  	|
+| 7g sugar               	| $2/kg = 1 cent       	|
+| 12g butter             	| $6.50/1lb = 17 cents 	|
+| Total ingredients cost 	| 69 cents (nice)      	|
