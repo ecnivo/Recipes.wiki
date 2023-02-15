@@ -5,7 +5,7 @@ _Makes one loaf, or 4 burger buns_
 
 ## Ingredients
 * 75g water
-* 105 milk
+* 105g milk
 * 4g yeast
 * 265g flour (optionally: substitute 80g of total with whole wheat flour)
 * 5g salt
