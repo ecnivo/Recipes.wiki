@@ -7,7 +7,8 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's mushroom soup https://www.seriouseats.com/easy-creamy-mushroom-soup-quick
 * Maangchi's Oi-muchim (cucumber salad) https://www.maangchi.com/recipe/oi-muchim
 * Maangchi's Kimchi https://www.maangchi.com/recipe/tongbaechu-kimchi
-* Serious Eat's ham and bean soup https://www.seriouseats.com/ham-and-bean-soup-recipe-5221025
+* Serious Eats' ham and bean soup https://www.seriouseats.com/ham-and-bean-soup-recipe-5221025
+* Serious Eats' ham and cheese scones https://www.seriouseats.com/ham-and-cheese-scones-recipe
 * WOL's smashed cuke salad https://thewoksoflife.com/smashed-asian-cucumber-salad/#recipe (smash the cukes between two nested metal bowls)
 * WOL's cold tofu https://thewoksoflife.com/spicy-cold-tofu-liangban-dofu/#recipe
 * WOL's tomato egg drop soup https://thewoksoflife.com/tomato-egg-drop-soup/#recipe
