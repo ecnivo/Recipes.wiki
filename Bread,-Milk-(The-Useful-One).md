@@ -25,7 +25,7 @@ Makes one loaf, or 4 large buns.
 1. Bake for additional 10 minutes (25 minutes total) -- be careful not to over-bake, as the inside can get dry. Internal temp target is 190F.
 1. After removing from oven, let cool on a wire rack to reduce sogginess. 
 
-##Cost
+## Cost
 Using early 2023 prices, Canadian dollars, bulk optimized pricing when available:
 | Item               	| Cost                            	|
 |--------------------	|---------------------------------	|
