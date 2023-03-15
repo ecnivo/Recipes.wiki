@@ -19,4 +19,4 @@ Makes 3 servings.
 1. Add tomatoes, stir. Deglaze as required with stock or water.
 1. Add drained beans, lentils, and corn kernels.
 1. Cover and simmer for 30 minutes-ish, or until the beans have softened. Don't eat raw beans!
-1. Optionally, puree. Mix in coconut cream and serve.
+1. Optionally, puree. Mix in coconut cream and serve with bread or pita.
