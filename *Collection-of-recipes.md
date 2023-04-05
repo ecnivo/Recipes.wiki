@@ -25,6 +25,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
 * Babish's Aglio e Olio (parsley pasta) https://www.bingingwithbabish.com/recipes/2017/5/4/aglioeolio
 * Maangchi's Sundubu (tofu soup) https://www.maangchi.com/recipe/haemul-sundubu-jjigae
+* Serious Eats' shepherd's pie https://www.seriouseats.com/shepherds-pie-beef-lamb-recipe
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
 * WOL's dan dan mian https://thewoksoflife.com/dan-dan-noodles/#recipe
 * WOL's mapo tofu https://thewoksoflife.com/ma-po-tofu-real-deal/#recipe
