@@ -3,7 +3,7 @@ _By Kenji, with metric conversions by me_
 Makes 680g of salmon
 
 ## Ingredients
-* 680 g salmon = 3-5 fillets, skin on/off optional
+* 680 g = 3-5 fillets of salmon, skin on/off optional
 * 70g = 1/4 cup miso (red or white, doesn't matter)
 * 78g = 1/3 cup sake
 * 15g = 1 Tbsp soy sauce
