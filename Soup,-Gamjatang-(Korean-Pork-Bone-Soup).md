@@ -16,7 +16,6 @@ Serves 7-8
 * 3 tablespoons fish sauce
 * ¼ cup deulkkae-garu (perilla seeds powder)
 * ½ teaspoon ground black pepper
-* 1 pound of napa cabbage, separate the green bits and white bits (cook the white bits longer)
 * 2 or 3 medium potatoes, peeled and cut into 1-inch cubes
 * 1 pound of napa cabbage, separate the green bits and white bits (cook the white bits longer)
 
