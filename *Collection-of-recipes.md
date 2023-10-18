@@ -52,6 +52,7 @@ Cooked, tested, and pretty good. Would make again.
 * JOC's swiss roll https://www.justonecookbook.com/matcha-swiss-roll/
 * JOC's Japanese cheesecake https://www.justonecookbook.com/souffle-japanese-cheesecake/
 * Red House Spice's ginger milk https://redhousespice.com/ginger-milk-curd/
+* Stella Parks' blueberry scones (experiment to find best way to incorporate frozen blueberries instead but don't make it too watery) ... Increased bake time by 10 minutes and only in top rack of oven https://www.seriouseats.com/lemon-blueberry-scones-vegan-recipe
 * Oatmeal raisin cookies
 
 # Etc
