@@ -48,7 +48,6 @@ Cooked, tested, and pretty good. Would make again.
 * RTE's profiteroles https://www.recipetineats.com/profiteroles/
 * Babish's dalgona https://youtu.be/XXnlVlkkkxM
 * WOL's HK milk tea https://thewoksoflife.com/hong-kong-milk-tea/#recipes
-* Hungry Huy's boba https://www.hungryhuy.com/how-to-cook-tapioca-pearls/
 * JOC's swiss roll https://www.justonecookbook.com/matcha-swiss-roll/
 * JOC's Japanese cheesecake https://www.justonecookbook.com/souffle-japanese-cheesecake/
 * Red House Spice's ginger milk https://redhousespice.com/ginger-milk-curd/
