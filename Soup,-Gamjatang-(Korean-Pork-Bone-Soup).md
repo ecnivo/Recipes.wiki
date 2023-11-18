@@ -27,6 +27,7 @@ Serves 3-4
 
 ## Special equipment
 Instant Pot
+
 Mega-sized pot
 
 ## Steps
