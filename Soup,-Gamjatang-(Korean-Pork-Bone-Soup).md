@@ -2,6 +2,8 @@ _By Maangchi, with mods by me_
 
 Serves 3-4
 
+Takes 2.5 - 3h for everything
+
 ## Ingredients
 * 3 pounds of pork neck bones (or back bones)
 * 15g ginger, sliced thinly
@@ -25,6 +27,10 @@ Serves 3-4
 * 60g soybean sprouts, washed and strained
 * 8 to 12 perilla leaves, washed (optional)
 
+-----
+
+* Serve with kimchi (optional)
+
 ## Special equipment
 Instant Pot
 
@@ -44,4 +50,4 @@ Mega-sized pot
 1. Cut the shittake mushrooms! (don't forget)
 1. Boil the mega-pot until the potatoes have softened, probably 20-30 minutes, add some salt to taste... everything up 'till now could be made ahead of time and cooled down
 1. Put in the rest of the ingredients (third part) and boil for 5-10 (until ready to serve)
-1. Serve with rice.
+1. Serve with rice and kimchi.
