@@ -11,13 +11,7 @@ For the paste:
 
 For dough:
 
-* 410 mL of 15% table cream (alternatively, mix 160 mL or 2 cups heavy cream, plus 250 mL or 1 c + 1 T milk)
-* 1 large egg
-* 75 g (1 c) sugar
-* 570 g (~4 c) all-purpose flour
-* 11 g active-dry yeast 
-* 7 g (1.5 t) salt
-* Egg wash (one egg + 5 g water + 8 g sugar, or whatever you want, really)
+One "[Bread, Milk (The Useful One)](https://github.com/ecnivo/Recipes/wiki/Bread,-Milk-(The-Useful-One))" recipe
 
 ## Steps
 Red bean paste:
