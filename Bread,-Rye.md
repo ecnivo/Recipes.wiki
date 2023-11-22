@@ -4,17 +4,24 @@ _https://www.kingarthurbaking.com/recipes/double-light-rye-bread-recipe_
 
 Makes two loaves.
 
+## Experimentation notes:
+This is a 60% hydration recipe. 
+
+Try 62.5% hydration: Use 197g water // Try 65% hydration: 214g
+
+Also try higher temps for shorter time, maybe 400 for 30 minutes? Next time: check the internal temp when it comes out of the oven.
+
 ## Ingredients (allow to come to room temperature!)
-* 4 cups (480g) AP flour
-* 2 cups (213g) rye or pumpernickel flour
+* 1 cup (236g) milk
+* 3/4 to 1 cup (177-236g) lukewarm water (Start with 177 grams, adding 1/2 Tbsp at a time until dough is a cohesive structure)
 * 2.5 teaspoons (10g) instant yeast
 * 1.5 tablespoons (20g) sugar
 * 2.5 teaspoons (15g) salt
 * 3 tablespoons (43g) butter
 * 1/3 cup (95g) molasses
+* 4 cups (480g) AP flour
+* 2 cups (213g) rye or pumpernickel flour
 * 1 tablespoon caraway seeds (optional)
-* 1 cup (236g) milk
-* 3/4 to 1 cup (177-236g) lukewarm water (Start with 177 grams, adding 1/2 Tbsp at a time until dough is a cohesive structure)
 
 ## Steps
 1. Mix in stand mixer.
