@@ -18,6 +18,7 @@ Makes one loaf, or 4 large buns.
 1. Proof for 60-80 minutes or 1.5x size, covered
 1. Punch down, and shape into desired shape.
     * If making burger buns: split into 100g each, or place the loaf in parchment-lined loaf pan. Each loaf should be around 500-600g. 
+    * If shaping a loaf, it is recommended to roll out the dough into a rectangle 9 x 9" (or the width of your loaf pan),  then rolling it up like a swiss roll. This method produces a better internal structure.
 1. Preheat oven to 375F, convection preferred
 1. Cover and proof 60-80 minutes more or until crowned (loaf) or expanded 1.5-2x size (buns)
 1. Use the other half of beaten egg to egg-wash the loaf/buns. **Don't forget to slash**, and optionally top with sesame seeds.
@@ -43,3 +44,4 @@ Using early 2023 prices, Canadian dollars, bulk optimized pricing when available
 ![PXL_20220725_155439984](https://github.com/ecnivo/Recipes/assets/10538710/a67b22e9-f319-4308-856e-ba153dd781c2)
 ![PXL_20220615_173847141](https://github.com/ecnivo/Recipes/assets/10538710/38f0ae42-25b7-4519-8453-f832db496b1d)
 ![PXL_20220615_180847854](https://github.com/ecnivo/Recipes/assets/10538710/0709036e-d2c0-44e0-9172-8cb9bb601279)
+![PXL_20210721_115959451 MP](https://github.com/ecnivo/Recipes/assets/10538710/b213e826-c79c-43f3-acc9-ba2efdb199c8)
