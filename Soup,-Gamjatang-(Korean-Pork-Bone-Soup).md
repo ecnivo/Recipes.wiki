@@ -7,9 +7,10 @@ Takes 2.5 - 3h for everything
 ## Ingredients
 * 3 pounds of pork neck bones (or back bones)
 * 15g ginger, sliced thinly
-* 1 tbsp doenjang (Korean fermented bean paste)
+* 2 tbsp doenjang (Korean fermented bean paste)
 * 2 dried Shiitake mushrooms
 * 1/2 medium onion, sliced
+* 1 large chili pepper, sliced
 
 ------
 * 3 garlic cloves, minced
@@ -20,7 +21,7 @@ Takes 2.5 - 3h for everything
 * ½ teaspoon ground black pepper
 * 1-2 medium potatoes, peeled and cut into 2-inch cubes
 * 225g (1/2 pound) of napa cabbage, separate the green bits and white bits (cook the white bits longer)
-* 2 green onions: turn the green part of one of the two into garnish for the next section. Chop the rest into 2-inch lengths.
+* 3 green onions: turn the green part of one of the three into garnish for the next section. Chop the rest into 2-inch lengths.
 
 -----
 
