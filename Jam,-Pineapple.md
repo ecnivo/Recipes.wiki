@@ -2,6 +2,9 @@ _Adapted from the Certo recipe card_
 
 Makes 1500 mL (3 jars)
 
+## Experimentation notes
+This batch came out a [little too watery](https://imgur.com/hjUVxTa). Try pressing the pineapple chunks through a strainer to dry them a bit more. Try adding a bit more sugar (+20%?) and reducing pineapple amount (-20%?)
+
 ## Ingredients
 * 3 cups drained pineapple bits (600g)
 * 7 cups sugar (1400g)
