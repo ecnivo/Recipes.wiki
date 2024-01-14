@@ -3,6 +3,8 @@ _By Lauren Weisenthal from Serious Eats, with mods by me_
 Serves 6.
 
 ## Ingredients
+* Butter, for lubrication
+
 In heat proof bowl:
 * 70g 10% cream
 * 100g dark chocolate, roughly chopped (it'll be melted)
