@@ -10,11 +10,11 @@ Makes 1 loaf.
 * 0.5 tsp cinnamon
 * 0.25 tsp nutmeg
 ### Wet
-* 1/2 cup butter/veg oil (113g butter)
+* 1/2 cup butter (113g)
 * 1/2 cup = 150 g brown sugar (alternatively, substitute 1/2 cup white sugar + 1/2 Tbsp molasses)
 * 2 eggs
-* 80 g yogurt or sour cream (reduce slightly if using veg oil)
-* 3 bananas, lots of brown spots extremely ripe
+* 60 g yogurt
+* 3 bananas, ripe
 * 1 tsp vanilla
 * (Optional) 100g mix-ins: nuts, dried fruit, chocolate chips
 
@@ -22,13 +22,12 @@ Makes 1 loaf.
 ~9x5 inch loaf pan.
 
 ## Steps
-1. Preheat oven to 350F, line loaf pan with parchment, grease if desired.
-2. Add dry ingredients to bowl and whisk together; set aside.
-3. In a bigger bowl, cream butter and sugar together.
-4. Beat in eggs one at a time.
-5. Incorporate the rest of the wet ingredients, except for any mix-ins. Chunky banana bits are okay if you like that sort of thing, no need to mash them before adding (bananas should be soft and squishy af).
-6. Sift and fold dry ingredients into the wet ingredients.
-7. Fold in mix-ins.
-8. Pour batter into loaf pan. Add toppings (nuts, cinnamon) if desired. Draw a line lengthwise down center of batter with wet finger/knife for neater presentation, but also optional because rustic cracked loaf tops are cool too.
-9. With oven at 350F, bake for 1 hour. Loaf is done when inserted toothpick comes out clean.
-10. Cool on wire rack.
+1. Preheat oven to 350F, line loaf pan with parchment
+1. Add dry ingredients to bowl and whisk together; set aside.
+1. In a stand mixer, cream butter and sugar together.
+1. Incorporate the rest of the wet ingredients, except for any mix-ins. Chunky banana bits are okay if you like that sort of thing, no need to mash them before adding (bananas should be soft and squishy af).
+1. Slowly add the dry ingredients into the wet ingredients. Make sure there is no unmixed flour, but also don't over-mix (causing gluten to form)
+1. Fold in mix-ins. 
+1. Pour batter into loaf pan. Add toppings (nuts, cinnamon) if desired. Draw a line lengthwise down center of batter with wet finger/knife for neater presentation, but also optional because rustic cracked loaf tops are cool too.
+1. With oven at 350F, bake for 1 hour. Loaf is done when inserted toothpick comes out clean (190F internal).
+1. Cool on wire rack. (this is very important) Cut thick slices and serve; optionally reheat each slice individually.
