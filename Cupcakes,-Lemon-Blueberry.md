@@ -25,3 +25,11 @@ Muffin tin + cupcake liners
 
 ## Steps
 1. Preheat to 350F
+1. Mix flour, baking powder, salt.
+1. Cream butter, sugar, and lemon zest.
+1. Add eggs and vanilla extract.
+1. Add dry ingredients. Mix just enough.
+1. On low speed: Add milk. Add lemon juice. Mix until just combined.
+1. Add blueberries, mix until just combined. DO NOT OVERMIX.
+1. Bake at 350F for 18-21 minutes.
+1. Cool on wire rack, and frost.
