@@ -33,3 +33,6 @@ Muffin tin + cupcake liners
 1. Add blueberries, mix until just combined. DO NOT OVERMIX.
 1. Bake at 350F for 20 (18-21) minutes.
 1. Cool on wire rack, and frost.
+
+## Gallery
+![417007245_1071981800591669_3006409130245912532_n](https://github.com/ecnivo/Recipes/assets/10538710/bddd7dc9-b988-4420-a374-68be7e160531)
