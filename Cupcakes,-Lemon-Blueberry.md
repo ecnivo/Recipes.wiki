@@ -1,0 +1,27 @@
+_by Sally's Baking Addiction_
+
+Makes 24.
+
+Pair with [[Swiss Meringue Buttercream]]
+
+## Ingredients
+### Dry
+* 282g flour
+* 12g = 3 tsp baking powder 
+* 5g = 0.75 tsp salt
+
+### Wet
+* 170g = 3/4 cup butter
+* 300g = 1.5 cup sugar
+* 1.5 Tbsp = 1-2 lemons' zest
+* 150g = 3 eggs
+* 10g = 2.25 tsp vanilla extract
+* 180g = 3/4 cup milk
+* 90g = 3/8 cup lemon juice
+* 210g = 1.5 cup fresh or frozen blueberries, tossed in 1 Tbsp flour
+
+## Special Equipment
+Muffin tin + cupcake liners
+
+## Steps
+1. Preheat to 350F
