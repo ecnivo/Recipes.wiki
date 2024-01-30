@@ -2,6 +2,9 @@ _By Woks of Life, modifications by me. "Not-quite-brioche"_
 
 Makes one loaf, or 4 large buns.
 
+## Experimental notes
+I feel like I need more dough volume to properly fill a loaf pan (8.5x4.5). Maybe try increasing all ingredients by 30%?
+
 ## Ingredients (allow to come to room temperature!)
 * 205g half and half (10% cream, but 18% is possible...)
 * 6g yeast (about 1/2 tbsp)
@@ -18,7 +21,6 @@ Makes one loaf, or 4 large buns.
 1. Proof for 60-80 minutes or 1.5x size, covered
 1. Punch down, and shape into desired shape.
     * If making burger buns: split into 100g each, or place the loaf in parchment-lined loaf pan. Each loaf should be around 500-600g. 
-    * If shaping a loaf, it is recommended to roll out the dough into a rectangle 9 x 9" (or the width of your loaf pan),  then rolling it up like a swiss roll. This method produces a better internal structure.
 1. Preheat oven to 375F, convection preferred
 1. Cover and proof 60-80 minutes more or until crowned (loaf) or expanded 1.5-2x size (buns)
 1. Use the other half of beaten egg to egg-wash the loaf/buns. **Don't forget to slash**, and optionally top with sesame seeds.
