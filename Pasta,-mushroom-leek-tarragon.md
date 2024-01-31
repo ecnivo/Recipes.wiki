@@ -17,9 +17,8 @@ Serves two.
 1. Wash and slice mushrooms.
 1. Add EVOO to saute pan, and heat to medium. 
 1. Add mushrooms, a bit of S&P, and cook until browned. Don't stir.
-1. Meanwhile: Mince garlic clove.
-1. Wash and chop leek: cut quarters lengthwise (but not along the whole length, so they stay together at the base). Rinse dirt and silt away, then slice. Discard ends.
-1. Lower heat to med/low, add garlic and leek to pan with mushrooms. Stir. Cook leek until it's lost moisture (this concentrates the flavour).
+1. Meanwhile, wash and chop leek: cut quarters lengthwise (but not along the whole length, so they stay together at the base). Rinse dirt and silt away, then slice. Discard ends.
+1. Lower heat to med/low, add leek to pan with mushrooms. Mince and add garlic. Stir. Cook leek until it's lost moisture (this concentrates the flavour).
 1. This is the time to start boiling pasta water + making fresh pasta.
 1. Add chicken stock, deglaze, and let reduce slightly.
 1. Add 1/4 cup heavy cream. It'll bubble and thicken up almost immediately. 
