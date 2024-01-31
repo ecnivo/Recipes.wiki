@@ -1,4 +1,4 @@
-_By me! With inspiration by Gordon Ramsay_
+[_By me! With inspiration by Gordon Ramsay_](https://www.youtube.com/watch?v=Yj7UfZR_yqA)
 
 Serves two.
 
