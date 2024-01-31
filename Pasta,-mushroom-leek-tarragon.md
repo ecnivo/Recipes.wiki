@@ -25,7 +25,7 @@ Serves two.
 1. Add 1/4 cup heavy cream. It'll bubble and thicken up almost immediately. 
 1. Remove from heat if waiting for pasta.
 1. When pasta is done, put it into the sauce and mix. Add pasta water (probably 60-120 mL = 1/4 to 1/2 cup) and cook down as required to thicken sauce. Pasta itself should turn a little darker colour due to absorption of the sauce.
-1. Top with chopped fresh tarragon. Suggestion: Serve with garlic bread.
+1. Add salt + pepper to taste, and top with chopped fresh tarragon. Suggestion: Serve with garlic bread.
 
 ## Gallery
 ![PXL_20240131_062154974](https://github.com/ecnivo/Recipes/assets/10538710/7d1710a4-2dd9-47fd-b355-a46e72f7dd08)
