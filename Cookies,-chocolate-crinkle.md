@@ -2,6 +2,9 @@
 
 Makes 24-36 (depending on size)
 
+## Experimentation notes
+Phoenix says: Try adding rum into the batter (obviously don't add mint LOL)
+
 ## Ingredients
 * 100g = 1 cup cocoa powder
 * 350g = 1.75 cups sugar
