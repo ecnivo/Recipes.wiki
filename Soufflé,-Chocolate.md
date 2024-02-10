@@ -49,6 +49,10 @@ Mise en place:
 1. Prepare icing sugar dusting. Prepare a tool to move hot ramekins onto serving dishes.
 1. After removing from the oven, dust with icing sugar and serve _**IMMEDIATELY**_ (do **not** allow to cool).
 
+
+## Prepare In Advance
+If you choose to prepare the soufflés in advance: After filling each prepared ramekin with the soufflé mixture, wrap each ramekin with plastic and refrigerate for up to one day. When ready, preheat the oven and bake the soufflés, straight from the fridge, for 15 minutes, then serve immediately.
+
 ## Gallery
 ![PXL_20240114_021221069](https://github.com/ecnivo/Recipes/assets/10538710/12169004-e4c0-41da-8830-579c0dc2ddf7)
 
