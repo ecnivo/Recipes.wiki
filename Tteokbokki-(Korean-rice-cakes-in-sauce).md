@@ -20,7 +20,7 @@ Sauce:
 
 Assembly:
 * 400g rice cakes (tteok)
-* 150g rice cakes (cut into similar form factor as rice cakes)
+* 150g fish cakes (cut into similar form factor as rice cakes)
 * other half of the leek, cut lengthwise into bits similar size as rice cakes
 * Garnish with scallions
 * Soft boiled egg
