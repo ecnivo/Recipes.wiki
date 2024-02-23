@@ -21,11 +21,14 @@ Key lime filling:
 * 8g flour
 * Pinch of salt
 
+## Equipment
+Stand mixer, recommended. Citrus juicer and microplane, recommended.
+
 ## Steps
-1. Cream butter and sugar.
+1. Cream butter and sugar in a stand mixer bowl.
 1. Add remaining dough ingredients. Put in fridge to chill. (doesn't need to be covered)
 1. Preheat oven to 350 with rack on lowest position.
-1. Mix filling ingredients. Whisk to get rid of lumps.
+1. Mix filling ingredients in a second bowl. Whisk to get rid of lumps.
 1. Prepare a baking sheet with parchment. The cookies don't really spread a lot.
 1. Make rounds for cookies (experiment: roll out and use round cookie cutters?) with 50g of dough each. Alternatively, make little cup-shaped receptacles.
 1. Dollop 0.5 - 1 Tbsp of filling onto each cookie. (experiment: figure out what to do with leftover filling)
