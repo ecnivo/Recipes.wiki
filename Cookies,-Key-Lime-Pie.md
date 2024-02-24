@@ -14,12 +14,12 @@ Cookie dough:
 * 400g graham crumb
 
 Key lime filling:
-* 150mL sweetened condensed milk (1/2 can) (_I have no idea how to measure half a can, so just double the recipe and serve some friends_)
-* 54g cream cheese
-* Zest of one lime
-* 45g lime juice (from the aforementioned lime)
-* 8g flour
-* Pinch of salt
+* 300mL sweetened condensed milk (1/2 can) (_I have no idea how to measure half a can, so just double the recipe and serve some friends_)
+* 110g cream cheese
+* Zest of two limes
+* 90g lime juice (from the aforementioned limes)
+* 16g flour
+* 1/2 tsp salt
 
 ## Equipment
 Stand mixer, recommended. Citrus juicer and microplane, recommended.
@@ -29,9 +29,13 @@ Stand mixer, recommended. Citrus juicer and microplane, recommended.
 1. Add remaining dough ingredients. Put in fridge to chill. (doesn't need to be covered)
 1. Preheat oven to 350 with rack on lowest position.
 1. Mix filling ingredients in a second bowl. Whisk to get rid of lumps.
-1. Prepare a baking sheet with parchment. The cookies don't really spread a lot.
-1. Make rounds for cookies (experiment: roll out and use round cookie cutters?) with 50g of dough each. Alternatively, make little cup-shaped receptacles.
-1. Dollop 0.5 - 1 Tbsp of filling onto each cookie. (experiment: figure out what to do with leftover filling)
+1. Pick one of two methods of forming:
+    1. Prepare a baking sheet with parchment, scoop 30g of cookie dough and form into 2.5in dia. discs. Place with 1-inch separation.
+    1. Dollop 1-2 Tbsp of filling onto each cookie; the dough spreads, the filling doesn't really.
+1. Alternate method:
+    1. Get muffin tin and cupcake liners.
+    1. Gather 50g of dough. Roll into a ball, then back into a disc, nestling into the cupcake liners.
+    1. Fill each with 2-3 Tbsp of filling, or until filled to make "mini cupcake pies"
 1. Bake for 13 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
 1. Refrigerate cookies.
 
