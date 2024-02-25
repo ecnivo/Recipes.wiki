@@ -2,6 +2,11 @@ _By [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies)
 
 Makes 16
 
+## Experimentation notes
+* Cookies are a little dry
+* Cookies spread too much
+* Could use a bit more lime flavour (try three limes' worth of zest?)
+
 ## Ingredients
 Cookie dough:
 * 170g butter
