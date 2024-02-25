@@ -16,7 +16,7 @@ Cookie dough:
 Key lime filling:
 * 300mL sweetened condensed milk (1 can)
 * 110g cream cheese
-* Zest of two limes
+* Zest of two limes (optional: buy a third lime; use its zest for garnish)
 * 90g lime juice (from the aforementioned limes, top it up with extra lemon/lime juice if required)
 * 16g flour
 * 1/2 tsp salt
@@ -37,7 +37,7 @@ Grater/microplane. Stand mixer and citrus juicer are recommended.
     1. Gather 30g of dough. Roll into a ball, then press into a disc, nestling into the cupcake liners.
     1. Fill each with 2-3 Tbsp of filling, or until filled to make "mini cupcake pies" (this method requires a little more filling -- so adjust ratios accordingly)
 1. Bake for 13 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
-1. Serve refrigerated.
+1. Optionally garnish with lime zest, serve refrigerated.
 
 ## Gallery
 ![](https://images.squarespace-cdn.com/content/v1/5efd3fe0f569006548a20672/1706991831951-VA7PSHUF2UXQEKXFH53S/Screen+Shot+2024-02-03+at+3.23.48+PM.png?format=500w)
