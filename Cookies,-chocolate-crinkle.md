@@ -12,6 +12,7 @@ Phoenix says: Try adding rum into the batter (obviously don't add mint LOL)
 * 4 eggs
 * 10g = 2 tsp vanilla extract
 * 10g = 2 tsp mint extract (optional)
+* 240g = 2 cups all-purpose flour 
 * 8g = 2 tsp baking powder
 * 6g = 1 tsp salt
 * ~120g = 1 cup icing sugar, for dusting (you can make icing sugar by putting granulated sugar in a food processor)
