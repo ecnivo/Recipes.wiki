@@ -7,6 +7,7 @@ Oh no, you've got too many egg whites. Or egg yolks.
 | Meringue Kisses / Pavlova | | | Lo |
 | Royal Icing | | | |
 | Egg White Noodles | | | |
+| Chocolate Souffle | | | |
 
 ## Recipes for extra egg yolks
 | Recipe | # egg yolks in recipe | # total ingredients | Effort |
