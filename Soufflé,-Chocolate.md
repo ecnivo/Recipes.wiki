@@ -8,12 +8,12 @@ Serves 6.
 In heat proof bowl:
 * 70g 10% cream
 * 100g dark chocolate, roughly chopped (it'll be melted)
-* 50g Dutch-process cocoa powder (No Name is Dutch-process)
 
 -----
 Mise en place:
 * 100g water
 * 5g (1 tsp) vanilla extract
+* 50g Dutch-process cocoa powder (No Name is Dutch-process) 
 
 -----
 Stand mixer:
