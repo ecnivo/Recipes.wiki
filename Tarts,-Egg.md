@@ -1,4 +1,4 @@
-Experimentation: try WOL https://thewoksoflife.com/hong-kong-egg-tarts/#recipe (they came out very very under, the shells weren't flaky, the custard was underdone). Rare WOL L. 
+Experimentation: try WOL https://thewoksoflife.com/hong-kong-egg-tarts/#recipe (they came out very very under, the shells weren't flaky, the custard was underdone). Rare WOL L. I bumped baking time to nearly 45 mins and it was fine. Maybe blind bake tart shells? 
 
 https://www.chainbaker.com/pasteis-de-nata/
 
