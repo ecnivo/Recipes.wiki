@@ -4,6 +4,7 @@ Makes 24-36 (depending on size)
 
 ## Experimentation notes
 Phoenix says: Try adding rum into the batter (obviously don't add mint LOL)
+Try matcha! https://www.foodnetwork.ca/recipe/matcha-crinkle-cookies/ 
 
 ## Ingredients
 * 100g = 1 cup cocoa powder
