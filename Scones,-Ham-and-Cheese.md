@@ -22,3 +22,6 @@ Makes 8, supposedly.
 1. Adjust oven rack to lower-middle position and preheat oven to 400°F (200°C). Add diced ham, scallion, and _**only 1 ounce cheese (shy 1/4 cup; 30g)**_; the rest will be used to top the scones. Add a light sprinkling of salt and pepper. Toss until well combined, then stir in milk and cream to form a stiff dough. Turn onto a lightly floured surface and pat into a slab, at least 1 inch thick. Cut into circular "stacks," cover with remaining cheese, and arrange on a parchment-lined half sheet pan.
 
 1. Bake until puffed and golden, about 25 minutes. Let cool at least 5 minutes. Serve as a snack, with eggy brunch dishes, or alongside hearty soups and stews. Leftovers can be stored up to 24 hours in an airtight container, then briefly warmed in a 350°F (180°C) oven to serve.
+
+## Gallery
+![PXL_20240407_204420105](https://github.com/ecnivo/Recipes/assets/10538710/6cbf4814-be72-47ba-b532-6234c378656c)
