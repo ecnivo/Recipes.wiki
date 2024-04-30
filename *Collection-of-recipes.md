@@ -18,8 +18,6 @@ Cooked, tested, and pretty good. Would make again.
 
 # Mains
 * Kenji's shakshuka https://www.seriouseats.com/shakshuka-north-african-shirred-eggs-tomato-pepper-recipe
-* Kenji's miso-soy salmon https://www.seriouseats.com/miso-glazed-salmon-in-the-toaster-oven-recipe
-* Kenji's vegetarian mushroom risotto https://www.seriouseats.com/pressure-cooker-mushroom-risotto-recipe
 * Kenji's halal-cart chicken / Shawarma chicken https://www.seriouseats.com/serious-eats-halal-cart-style-chicken-and-rice-white-sauce-recipe
 * Kenji's garlic shrimp https://www.seriouseats.com/spanish-style-garlic-shrimp-gambas-al-ajillo-recipe
 * Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
@@ -28,7 +26,6 @@ Cooked, tested, and pretty good. Would make again.
 * Serious Eats' shepherd's pie https://www.seriouseats.com/shepherds-pie-beef-lamb-recipe
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
 * WOL's dan dan mian https://thewoksoflife.com/dan-dan-noodles/#recipe
-* WOL's mapo tofu https://thewoksoflife.com/ma-po-tofu-real-deal/#recipe
 * WOL's hot pots https://thewoksoflife.com/hot-pot/#recipe and https://thewoksoflife.com/tomato-hot-pot-beef/#recipe
 * WOl's egg-tomato stir fry https://thewoksoflife.com/stir-fried-tomato-and-egg/#recipe
 * WOL's steamed scallops with glass noodles https://thewoksoflife.com/steamed-scallops-noodles/#recipes
@@ -39,6 +36,7 @@ Cooked, tested, and pretty good. Would make again.
 * WOL's pork and glass noodle soup https://thewoksoflife.com/glass-noodles-pork-napa-cabbage/#recipe
 * JOC's grilled saury https://www.justonecookbook.com/grilled-sanma/
 * JOC's japchae https://www.justonecookbook.com/japchae/
+* JOC's Miso chicken marinade https://www.justonecookbook.com/garlic-miso-chicken-wings/
 * JOC's chicken curry https://www.justonecookbook.com/simple-chicken-curry/#wprm-recipe-container-59001
 * Budget Bytes' Red Beans Sausage and Rice https://www.budgetbytes.com/quickie-red-beans-and-rice/
 * The Comestible's Green Goddess Bowl https://thecomestible.substack.com/p/chicken-and-sweet-potato-avocado
@@ -47,7 +45,6 @@ Cooked, tested, and pretty good. Would make again.
 # Desserts
 * RTE's profiteroles https://www.recipetineats.com/profiteroles/
 * Babish's dalgona https://youtu.be/XXnlVlkkkxM
-* WOL's HK milk tea https://thewoksoflife.com/hong-kong-milk-tea/#recipes
 * JOC's swiss roll https://www.justonecookbook.com/matcha-swiss-roll/
 * JOC's Japanese cheesecake https://www.justonecookbook.com/souffle-japanese-cheesecake/
 * Red House Spice's ginger milk https://redhousespice.com/ginger-milk-curd/
