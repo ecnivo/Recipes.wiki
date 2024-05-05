@@ -2,7 +2,7 @@
 | Item             | Empty Weight |
 |------------------|--------------|
 | Stand mixer bowl | 677g         |
-| PRUTA container from Ikea, bottom only | 7g |
+| PRUTA container from Ikea, 70mL, bottom only | 7g |
 
 ### Packaging
 | Item                                       | Empty Weight                                          |
