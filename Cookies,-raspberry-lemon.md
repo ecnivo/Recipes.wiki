@@ -48,12 +48,12 @@ Make the raspberry curd:
 
 Day of:
 1. Adjust the oven rack to the middle position, pre-heat the oven to 350ºF (180ºC) and line two large baking sheets with parchment/baking paper. Tip: You will bake the cookies in multiple batches, so you can line two baking sheets if you have them on hand. Otherwise, just re-use the same baking sheet, but make sure to cool it completely before you place the next batch of unbaked cookies onto it.
-1. Use a 2-tablespoon cookie or ice cream scoop to scoop out a portion of the cookie dough. It should be ~30g each. Drop it directly into a bowl of powdered/icing sugar and roll it around until it’s evenly coated. Don't knock off the sugar.
+1. Use a 2-tablespoon cookie or ice cream scoop to scoop out a portion of the cookie dough. They should be 25g each. Drop it directly into a bowl of powdered/icing sugar and roll it around until it’s evenly coated. Don't knock off the sugar.
 1. Repeat with the rest of the cookie dough, you should get 16 cookies in total. Put the dough back in the fridge between batches.
 1. Place the sugar-coated cookie dough balls onto the lined baking sheets, with 3+ inches between them, about 8 per baking sheet (as the cookies will spread during baking).
 1. Use a ½-tablespoon measuring spoon to make an indent in the centre of each cookie dough ball (make sure that you press only halfway through each cookie dough ball, not all the way through). Alternatively, use the end of a blunt instrument (eg. whisk, spatula, etc.)
 1. Fill the cookies with about 1 (generous) teaspoon of raspberry curd. Note that you won't use up all of the raspberry curd. You can use the remainder to serve with the cookies, or you can spread it on bread or cakes, swirl it into frosting or similar.
-1. Bake one baking sheet at a time at 350ºF (180ºC) for 9-12 minutes or until the cookies have spread and cracked around the edges and the raspberry curd centre is slightly puffed up but NOT visibly bubbling (this will ensure that it stays beautifully smooth and creamy).
+1. Bake one baking sheet at a time at 350ºF (180ºC) for 10-12 minutes or until the cookies have spread and cracked around the edges and the raspberry curd centre is slightly puffed up but NOT visibly bubbling (this will ensure that it stays beautifully smooth and creamy).
 1. While the first batch of cookies is baking, keep the second baking sheet with the cookies in the fridge until needed.
 1. The cookies will be very soft and delicate immediately out of the oven. Allow them to cool on the baking sheet for about 5-10 minutes before transferring them to a wire rack to cool completely.
 1. These raspberry curd lemon cookies are amazing both warm and at room temperature, but I find them to be at their very best when they're chilled from the fridge.
