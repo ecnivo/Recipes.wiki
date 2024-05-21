@@ -53,6 +53,8 @@ For the filling –
 - Make dough the night before, chill overnight, then cut/mould the day of baking
 
 ## Gallery
-![](https://cdn.discordapp.com/attachments/886113058781556737/1226685796946411631/PXL_20240407_222251496.jpg?ex=6625ab2c&is=6613362c&hm=efc882148e2ca930273f335502ac4fd93ee2e1b4f4490c6a21ca82fb1f23313b&)
+![PXL_20240405_004818373 MP~2](https://github.com/ecnivo/Recipes/assets/10538710/54ed0fb2-7859-48f8-bd11-33f6ffba91b7)
+![PXL_20240520_214008361](https://github.com/ecnivo/Recipes/assets/10538710/30f1bd5d-02c0-4dac-9a12-90f72e7f4562)
+
 
 Notes: I tried WOL's (https://thewoksoflife.com/hong-kong-egg-tarts/#recipe), they came out very very under, the shells weren't flaky, the custard was underdone. Rare WOL "L". I bumped baking time to nearly 45 mins and it was fine. The above recipe is much better.
