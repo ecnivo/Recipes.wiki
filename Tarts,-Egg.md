@@ -29,6 +29,7 @@ For the filling –
 1. Wrap the pastry in clingfilm and refrigerate for 30 minutes.
 1. Roll it out to a large square. This time brush the whole surface with butter. Trim the very top and bottom of the pastry and then roll it up into a tight log. Pinch the seam together at the end. Many more layers have been created.
 1. Wrap in clingfilm and refrigerate until it has set. It took around 1 hour for me. You can leave it in the fridge for a few days even.
+---
 1. Make the custard mix. In a small bowl whisk the 20g plain flour with the 30g milk to a smooth paste. Leave on the side.
 1. Combine the 120g milk with the vanilla paste in a pan and bring up to a boil.
 1. Pour the hot milk over the flour/milk paste and whisk until smooth.
@@ -37,9 +38,8 @@ For the filling –
 1. Once you are ready to bake pre-heat the oven to 250C (482F) fan off. **Make sure it is well pre-heated for at least 30 minutes. If you have a baking stone or steel, then I would suggest using it.** A thick base will ensure that the bottom bakes properly.
 1. ~~Brush the muffin tin with butter.~~ Trim the edges of the pastry log and cut the pastry into 12 equal pieces.
 1. Place the pieces in the muffin tray. Gently press the pastry down and out sideways using your thumbs. You want the bottom to be as thin as possible and the sides to be nice and even. The pastry should cover the whole surface of the muffin mould.
-1. Pour the custard mix into the pastry cases and bake for 10 – 12 minutes until the surface of the custard has slightly burned and the sides of the pastry look golden brown. **Phoenix and I have determined that bumping bake time to 16-24 minutes, depending on  darkness desired, may be necessary.**
-1. Remove from the muffin tin, leave to cool down.
-1. Enjoy with a dusting of icing sugar and cinnamon alongside a black coffee.
+1. Pour the custard mix into the pastry cases and bake for 10 – 12 minutes until the surface of the custard has slightly burned and the sides of the pastry look golden brown. **Phoenix and I have determined that bumping bake time to 16-24 minutes, depending on  darkness desired, may be necessary. Note from 20 May 2024: 16-20 minutes at 485F with premade tart shells that've been defrosted worked fantastic, without the tops getting browned at all.**
+1. Remove from the muffin tin, leave to cool down; Enjoy with a dusting of icing sugar and cinnamon alongside a black coffee.
 
 ## Phoenix Notes
 - Don't over fill, it'll spill
