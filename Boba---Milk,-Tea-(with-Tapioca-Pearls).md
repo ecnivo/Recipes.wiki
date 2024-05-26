@@ -37,7 +37,7 @@ Try reducing total cook time.
 ## Ingredients
 * 6 teabags (black tea; earl grey works great)
 * 300 mL Sweetened condensed milk
-* 100 mL milk
+* 100 mL milk (or 10% cream) (or 35% cream)
 
 ## Steps
 1. Boil water. Reduce heat and add 6 teabags.
