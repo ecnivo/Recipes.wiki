@@ -10,7 +10,7 @@ Serves 2.
 * 2 Tbsp fermented bean sauce (doubanjiang)
 * 1/3 cup chicken broth (or water + chicken broth powder)
 * 1 tsp soy sauce (preferably dark)
-* 1 lb tofu, soft or silken
+* 1 lb tofu, soft
 * 2 tsp corn starch
 * 1/2 tsp sesame oil
 * 1/2 tsp sugar, to taste if desired
