@@ -18,8 +18,8 @@ Each 2 Tbsp cookie (approximately 4 inches in diameter) contains around 15 ± 2 
 
 ---
 
-* 200 g packed brown sugar
-* 50 g granulated sugar
+* 250 g sugar
+* 40 g molasses
 
 ---
 
@@ -42,7 +42,7 @@ Each 2 Tbsp cookie (approximately 4 inches in diameter) contains around 15 ± 2 
 1. Mix salt / flour / baking soda. Set aside.
 1. Melt + brown butter (low to medium heat, constantly stirring. Don't burn it!). Also preheat oven to 375 F.
 2. Let brown butter cool, and add cold butter in (should not sizzle). 
-1. Mix in sugars. The mixture should be like wet sand. _Tip: 200 g brown sugar is approximately 1 cup of white sugar + 2 Tbsp of molasses)_
+1. Mix in sugar + molasses. The mixture should be like wet sand. _Tip: The sugar + molasses is equivalent to 200g brown sugar + 50g white sugar_
 1. Mix in eggs and vanilla.
 1. Mix in chopped chocolate and salt/flour/baking soda. Don't overmix, else develop gluten. Optionally, place bowl in fridge.
 1. Meanwhile, prepare baking sheets with parchment.
