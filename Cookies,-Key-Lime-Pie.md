@@ -41,7 +41,7 @@ Grater/microplane. Stand mixer and citrus juicer are recommended.
     1. Get muffin tin and cupcake liners.
     1. Gather 45g of dough. Roll into a ball, then press into a disc, nestling into the cupcake liners.
     1. Fill each with 2-3 Tbsp of filling, or until filled to make "mini cupcake pies" (this method requires a little more filling -- so adjust ratios accordingly)
-1. Bake for 13 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
+1. Bake for 15 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
 1. Optionally garnish with lime zest or slice, serve refrigerated.
 
 ## Gallery
