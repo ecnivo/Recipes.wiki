@@ -1,6 +1,6 @@
 _By [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies), with mods by me_
 
-Makes 16
+Makes 18
 
 ## Experimentation notes
 * Cookies are a little dry
@@ -39,7 +39,7 @@ Grater/microplane. Stand mixer and citrus juicer are recommended.
     1. Dollop 1-2 Tbsp of filling onto each cookie; the dough spreads, the filling doesn't really. You can safely pile a lot of filling on top without it falling over the edge.
 1. Alternate method:
     1. Get muffin tin and cupcake liners.
-    1. Gather 40g of dough. Roll into a ball, then press into a disc, nestling into the cupcake liners.
+    1. Gather 45g of dough. Roll into a ball, then press into a disc, nestling into the cupcake liners.
     1. Fill each with 2-3 Tbsp of filling, or until filled to make "mini cupcake pies" (this method requires a little more filling -- so adjust ratios accordingly)
 1. Bake for 13 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
 1. Optionally garnish with lime zest or slice, serve refrigerated.
