@@ -31,4 +31,4 @@ Onigiri mold is very helpful!
 1. Wrap in half a nori sheet immediately before consumption. Otherwise, store the nori in a separate airtight bag to keep it sorta-fresh.
 
 ## Gallery
-![PXL_20240612_200307609](https://github.com/user-attachments/assets/09d6002f-ce8c-4125-b99f-de3cd3af9f4d)
+![PXL_20240809_202722143](https://github.com/user-attachments/assets/af013471-1102-43dc-a3db-af349b1b45cf)
