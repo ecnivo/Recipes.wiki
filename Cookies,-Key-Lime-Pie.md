@@ -4,6 +4,7 @@ Makes 18
 
 ## Experimentation notes
 * Filling a little heavy / dense, maybe whip it? Or, failing, that, fold in 2 egg whites like a meringue? 
+* candy the limes for garnish? 
 
 ## Ingredients
 Cookie dough:
