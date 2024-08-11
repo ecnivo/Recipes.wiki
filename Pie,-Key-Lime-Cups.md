@@ -33,9 +33,9 @@ Grater/microplane. Stand mixer and citrus juicer are recommended.
 1. Add remaining dough ingredients. Put in fridge to chill. (doesn't need to be covered)
 1. Preheat oven to 350 with rack on lowest position.
 1. Mix filling ingredients in a second bowl. Whisk to get rid of lumps (electric immersion blender does the trick on medium speed).
-    1. Get muffin tin and cupcake liners.
-    1. Gather 45g of dough. Roll into a ball, then press into a disc, nestling into the cupcake liners.
-    1. Fill each with 2-3 Tbsp of filling
+1. Get muffin tin and cupcake liners.
+1. Gather 45g of dough. Press into the cupcake liners.
+1. Fill each with 2-3 Tbsp of filling
 1. Bake for 15 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
 1. Optionally garnish with lime zest or slice, serve refrigerated.
 
