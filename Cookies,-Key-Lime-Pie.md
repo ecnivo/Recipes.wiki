@@ -3,7 +3,7 @@ _By [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies)
 Makes 18
 
 ## Experimentation notes
-* Filling a little heavy / dense, maybe fold in 2 egg whites like a meringue? 
+* Filling a little heavy / dense, maybe whip it? Or, failing, that, fold in 2 egg whites like a meringue? 
 
 ## Ingredients
 Cookie dough:
