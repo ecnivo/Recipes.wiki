@@ -3,9 +3,7 @@ _By [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies)
 Makes 18
 
 ## Experimentation notes
-* Cookies are a little dry
-* Cookies spread too much
-* Could use a bit more lime flavour (try three limes' worth of zest?)
+* Filling a little heavy / dense, maybe fold in 2 egg whites like a meringue? 
 
 ## Ingredients
 Cookie dough:
@@ -21,7 +19,7 @@ Cookie dough:
 Key lime filling:
 * 300mL sweetened condensed milk (1 can)
 * 110g cream cheese
-* Zest of two limes (optional: buy a third lime; use its zest or slice it up thinly for garnish)
+* Zest of three limes (optional: buy a fourth lime; use its zest or slice it up thinly for garnish)
 * 90g lime juice (from the aforementioned limes, top it up with extra lemon/lime juice if required)
 * 16g flour
 * 1/2 tsp salt
