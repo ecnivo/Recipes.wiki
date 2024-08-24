@@ -1,3 +1,5 @@
+Hey! You! This recipe includes a 4-hour rest in the fridge. Plan accordingly!
+
 [_By Preppy Kitchen, with mods by me_](https://preppykitchen.com/chocolate-crinkle-cookies/#recipe)
 
 Makes 24-36 (depending on size)
