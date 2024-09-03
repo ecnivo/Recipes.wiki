@@ -25,6 +25,8 @@ _This recipe isn't meant to be authentic, but instead easier to cook & just tast
 * 1/2 tsp dried thyme
 * 1/2 tsp dried oregano
 * 1/4 tsp cayenne pepper
+* 1 tsp black pepper
+* 1 tsp salt
 * a bay leaf
 
 ***
