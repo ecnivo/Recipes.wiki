@@ -1,4 +1,4 @@
-_By [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies), with so many mods by me_
+_Inspo by [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies), with so many mods by me_
 
 Makes 24
 
