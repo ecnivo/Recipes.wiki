@@ -1,9 +1,11 @@
 _From https://sallysbakingaddiction.com/swiss-meringue-buttercream_
 
-## Notes
-I have bad memories of this. Cream cheese icing has been pretty good in the past?? Try that instead??
+
 
 2.5 cups of frosting: a 9-inch cake, _or_ lightly frost 1 dozen cupcakes, _or_ heavy frost 0.5 dozen cupcakes. It is not recommended to make more than a double batch (6 egg whites) due to stand mixer limitations
+
+## Notes
+I have bad memories of this. Cream cheese icing has been pretty good in the past?? Try that instead??
 
 ## Ingredients
 
