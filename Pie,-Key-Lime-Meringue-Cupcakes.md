@@ -1,20 +1,19 @@
-_By [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies), with mods by me_
+_By [Ryan Nordheimer](https://ryannordheimer.com/myrecipes/key-lime-pie-cookies), with so many mods by me_
 
-Makes 18
+Makes 24
 
 ## Experimentation notes
-* Filling's a little heavy / dense, maybe whip it? Or, failing, that, fold in 2 egg whites like a meringue? 
 * candy the limes for garnish? 
 
 ## Ingredients
 Cookie dough:
-* 170g butter
+* 150g butter
 * 75g sugar
 * 5g molasses
 * 0.75 tsp salt
 * 2 eggs (~100g)
 * 10g = 2 tsp vanilla extract
-* 30g = 1/4 cup flour
+* 40g = 1/4 cup flour
 * 400g graham crumb
 
 Key lime filling:
@@ -24,18 +23,21 @@ Key lime filling:
 * 90g lime juice (from the aforementioned limes, top it up with extra lemon/lime juice if required)
 * 10g flour
 * 1/2 tsp salt
+* 3 egg whites
 
 ## Equipment
 Grater/microplane. Stand mixer and citrus juicer are recommended. 
 
 ## Steps
 1. Cream butter and sugar in a stand mixer bowl.
-1. Add remaining dough ingredients. Put in fridge to chill. (doesn't need to be covered)
+1. Add remaining dough ingredients. Put in another bowl, then into the fridge to chill. Wash the stand mixer bowl.
 1. Preheat oven to 350 with rack on lowest position.
-1. Mix filling ingredients in a second bowl. Whisk to get rid of lumps (electric immersion blender does the trick on medium speed).
+1. Mix filling ingredients (except egg whites) in a second bowl. Whisk at high speed to get rid of lumps. Put in another bowl, then into the fridge to chill. Wash the stand mixer bowl and whisk.
+1. Whip the 3 egg whites to (very) stiff peaks. Fold + cut 1/3 of the egg whites into the filling, to lighten.
+1. Fold the filling back into the egg whites, but don't cut! Put it into the fridge to chill.
 1. Get muffin tin and cupcake liners.
-1. Gather 45g of dough. Press into the cupcake liners.
-1. Fill each with 2-3 Tbsp of filling
+1. Gather 30g of dough. Press into the cupcake liners.
+1. Pipe meringue filling into each cupcake.
 1. Bake for 15 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
 1. Optionally garnish with lime zest or slice, serve refrigerated.
 
