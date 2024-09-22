@@ -31,14 +31,15 @@ Grater/microplane. Stand mixer and citrus juicer are recommended.
 ## Steps
 1. Cream butter and sugar in a stand mixer bowl.
 1. Add remaining dough ingredients. Put in another bowl, then into the fridge to chill. Wash the stand mixer bowl.
-1. Preheat oven to 350 with rack on lowest position.
+1. Preheat oven to 350 with rack in the middle. 
 1. Mix filling ingredients (except egg whites) in a second bowl. Whisk at high speed to get rid of lumps. Put in another bowl, then into the fridge to chill. Wash the stand mixer bowl and whisk.
 1. Whip the 3 egg whites to (very) stiff peaks. Fold + cut 1/3 of the egg whites into the filling, to lighten.
 1. Fold the filling back into the egg whites, but don't cut! Put it into the fridge to chill.
 1. Get muffin tin and cupcake liners.
 1. Gather 30g of dough. Press into the cupcake liners.
 1. Pipe meringue filling into each cupcake.
-1. Bake for 15 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
+1. Bake for 17-20 minutes, until the filling is set and the edges of the cookies begin to pick up some color.
+1. Rest for 15 minutes in the cupcake tin, then transfer to wire rack. 
 1. Optionally garnish with lime zest or slice, serve refrigerated.
 
 ## Gallery
