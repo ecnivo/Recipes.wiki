@@ -2,7 +2,7 @@ _by Sally's Baking Addiction_
 
 Makes 24.
 
-Pair with [[Swiss Meringue Buttercream]]
+Pair with [[Buttercream, Swiss Meringue]]
 
 ## Ingredients
 ### Dry
