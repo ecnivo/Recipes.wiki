@@ -1,6 +1,6 @@
 _by Sally's Baking Addiction_
 
-Makes 24.
+Makes 20.
 
 Pair with [[Buttercream, Swiss Meringue]]
 
@@ -31,7 +31,7 @@ Muffin tin + cupcake liners
 1. Add dry ingredients. Mix just enough.
 1. On low speed: Add milk. Add lemon juice. Mix until just combined.
 1. Add blueberries, mix until just combined. DO NOT OVERMIX.
-1. Fill cupcake liners to approx 60% -- should be approx 65g of batter each.
+1. Fill cupcake liners to approx 80% -- should be approx 80g of batter each.
 1. Bake at 350F for 20 (18-21) minutes.
 1. Cool on wire rack, and frost.
 
