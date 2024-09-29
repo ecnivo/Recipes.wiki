@@ -21,7 +21,7 @@ Serves 2 as a main or 3 as a side.
 
 ## Steps
 1. Put Instant Pot in saute-low and melt oils. Wash and slice mushrooms.
-1. Set Instant Pot to saute-high and add mushrooms into oil. Add salt + pepper. There will be a lot of moisture, let it evaporate away and the mushrooms to brown slightly in the fat. Some may stick -- stir as required.
+1. Set Instant Pot to saute-high and add mushrooms into oil. Add salt + pepper. There will be a lot of moisture, let it evaporate away and the mushrooms to brown slightly in the fat. Some may stick -- stir as required. Reserve 1/4 of the mushrooms for serving later.
 1. Slice onions pole-to-pole, and mince garlic. Put into the Instant Pot. Add rice.
 1. Add the soy, miso, and wine. Continue cooking on saute to evaporate a bit of the wine.
 1. Add stock.
