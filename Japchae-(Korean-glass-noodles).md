@@ -1,6 +1,6 @@
 _By [Just One Cookbook](https://www.justonecookbook.com/japchae/), with mods by me_
 
-Serves 2.
+Serves 6.
 
 ## Ingredients
 * 400g = almost 1 lb of sweet potato glass noodles, circular cross-section, "dangmyeon"
