@@ -41,6 +41,7 @@ Cooked, tested, and pretty good. Would make again.
 * Budget Bytes' Red Beans Sausage and Rice https://www.budgetbytes.com/quickie-red-beans-and-rice/
 * The Comestible's Green Goddess Bowl https://thecomestible.substack.com/p/chicken-and-sweet-potato-avocado
 * u/TheBigFalkowski's chicken potato corn chowder https://www.reddit.com/r/slowcooking/comments/uven3x/comment/i9kwgjn/
+* Reddit's Upvote soup https://www.365daysofcrockpot.com/instant-pot-creamy-tortellini-spinach-and-chicken-soup/#recipejump
 
 # Desserts
 * RTE's profiteroles https://www.recipetineats.com/profiteroles/
