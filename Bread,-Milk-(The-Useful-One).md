@@ -21,10 +21,10 @@ I feel like I need more dough volume to properly fill a loaf pan (8.5x4.5). Mayb
 1. Proof for 60-80 minutes or 1.5x size, covered
 1. Punch down, and shape into desired shape.
     * If making burger buns: split into 100g each, or place the loaf in parchment-lined loaf pan. Each loaf should be around 500-600g. 
-1. Preheat oven to 375F, convection preferred
+1. Preheat oven to 375F, convection preferred. For non-convection, preheat to 400.
 1. Cover and proof 60-80 minutes more or until crowned (loaf) or expanded 1.5-2x size (buns)
 1. Use the other half of beaten egg to egg-wash the loaf/buns. **Don't forget to slash**, and optionally top with sesame seeds.
-1. Bake for 10 minutes at 375F.
+1. Bake for 10 minutes at 375F (400F non convection).
 1. Keeping the door closed, lower the temperature to 350F, and turn off convection.
 1. Buns: bake for additional 10 minutes (25 minutes total). For loaf, bake for 35 minutes total. Be careful not to over-bake, as the inside can get dry. Internal temp target is 190F.
 1. After removing from oven, remove immediately from the loaf pan and let cool on a wire rack.
