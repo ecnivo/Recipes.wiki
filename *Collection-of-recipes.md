@@ -21,7 +21,6 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's halal-cart chicken / Shawarma chicken https://www.seriouseats.com/serious-eats-halal-cart-style-chicken-and-rice-white-sauce-recipe
 * Kenji's garlic shrimp https://www.seriouseats.com/spanish-style-garlic-shrimp-gambas-al-ajillo-recipe
 * Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
-* Babish's Aglio e Olio (parsley pasta) https://www.bingingwithbabish.com/recipes/2017/5/4/aglioeolio
 * Maangchi's Sundubu (tofu soup) https://www.maangchi.com/recipe/haemul-sundubu-jjigae
 * Serious Eats' shepherd's pie https://www.seriouseats.com/shepherds-pie-beef-lamb-recipe
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
