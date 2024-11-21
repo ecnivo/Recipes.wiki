@@ -6,7 +6,7 @@ Serves 6.
 * Butter, for lubrication
 
 In heat proof bowl:
-* 70g 10% cream
+* 70g 10% cream ("More fat = more rich" ... anywhere from 2% milk to 35% cream works)
 * 100g dark chocolate, roughly chopped (it'll be melted)
 
 -----
