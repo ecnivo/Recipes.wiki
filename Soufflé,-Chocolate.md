@@ -17,7 +17,7 @@ Mise en place:
 
 -----
 Stand mixer:
-* 8 eggs' worth of egg **whites** (see "[[*Excess Egg Guide]]") ... DO NOT ALLOW ANY EGG YOLK, IT WILL RUIN IT
+* 8 eggs' worth of egg **whites** (equal to 240g; see "[[*Excess Egg Guide]]") ... DO NOT ALLOW ANY EGG YOLK, IT WILL RUIN IT
 
 -----
 Mise en place:
