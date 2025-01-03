@@ -25,5 +25,5 @@ Cast iron pan (optional), rolling pin
 1. Egg wash; first, bake for 10 minutes at 375F w/ convection, then 10 more minutes at 350F non-convection (or until browned, careful not to burn them!)
     Tip: if convection is unavailable, simply bake for 375F for 20-23 minutes.
 
-![](https://cdn.discordapp.com/attachments/886113058781556737/1034977148278165504/unknown.png)
-![](https://cdn.discordapp.com/attachments/886113058781556737/1034977148710158386/unknown.png)
+## Gallery
+![PXL_20211102_183103412](https://github.com/user-attachments/assets/87ed5a97-02f9-4137-92ae-7e8b349db00d)
