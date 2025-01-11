@@ -4,6 +4,7 @@ Makes 24
 
 ## Experimentation notes
 * candy the limes for garnish? 
+* Roll the cookie dough out like a sugar cookie; cut even circles, and deposit key lime filling using a scoop in measured amounts
 
 ## Ingredients
 Cookie dough:
