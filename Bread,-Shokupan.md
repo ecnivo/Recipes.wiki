@@ -1,19 +1,19 @@
 _By America's Test Kitchen https://www.americastestkitchen.com/recipes/14709-shokupan-japanese-white-bread_
 
-Makes 1 loaf in a large closed-top loaf pan, or two loaves in normal loaf pans
+Makes 1 loaf in a normal loaf pan
 
 ## Ingredients
 Yudane:
-* 117g flour
-* 117g boiling water (weigh the boiling water to account for steam losses)
+* 88g flour
+* 88g boiling water (weigh the boiling water to account for steam losses)
 
 Remainder of dough:
-* 300g milk
-* 6g yeast
-* 416g flour (additional)
-* 25g sugar
-* 9g salt
-* 28g butter
+* 225g milk
+* 4g yeast
+* 312g flour (additional)
+* 19g sugar
+* 7g salt
+* 21g butter
 
 ## Steps
 1. Make yudane: mix boiling water and flour. Form a rough but uniform dough. 
