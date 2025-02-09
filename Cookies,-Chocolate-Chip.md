@@ -19,7 +19,7 @@ Each 2 Tbsp cookie (approximately 4 inches in diameter) contains around 15 ± 2 
 ---
 
 * 250 g sugar
-* 40 g molasses
+* 15 g molasses
 
 ---
 
