@@ -36,7 +36,7 @@ Each 2 Tbsp cookie (approximately 4 inches in diameter) contains around 15 ± 2 
 * Salt, for sprinkling
 
 ## Special equipment
-2 Tbsp or so cookie scoop
+2 Tbsp or so cookie scoop. I'd recommend 1
 
 ## Steps
 1. Mix salt / flour / baking soda. Set aside.
@@ -44,7 +44,7 @@ Each 2 Tbsp cookie (approximately 4 inches in diameter) contains around 15 ± 2 
 2. Let brown butter cool, and add cold butter in (should not sizzle). 
 1. Mix in sugar + molasses. The mixture should be like wet sand. _Tip: The sugar + molasses is equivalent to 200g brown sugar + 50g white sugar_
 1. Mix in eggs and vanilla.
-1. Mix in chopped chocolate and salt/flour/baking soda. Don't overmix, else develop gluten. Optionally, place bowl in fridge.
+1. Mix in salt/flour/baking soda. Don't overmix, else develop gluten. Mix in chocolate. 
 1. Meanwhile, prepare baking sheets with parchment.
 1. Scoop mixture onto baking sheets, spaced minimum 4 inches between centers. Sprinkle with the fanciest salt you can muster.
     
