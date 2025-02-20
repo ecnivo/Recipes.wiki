@@ -23,7 +23,7 @@ Key lime filling:
 * 90g lime juice (from the aforementioned limes, top it up with extra lemon/lime juice if required)
 * 20g flour
 * 1/2 tsp salt
-* 3 egg whites
+* 2 egg whites
 
 ## Equipment
 Grater/microplane. Stand mixer and citrus juicer are recommended. 
@@ -41,5 +41,4 @@ Grater/microplane. Stand mixer and citrus juicer are recommended.
 1. Optionally garnish with candied lime or pavlova or something.
 
 ## Gallery
-![](https://images.squarespace-cdn.com/content/v1/5efd3fe0f569006548a20672/1706991831951-VA7PSHUF2UXQEKXFH53S/Screen+Shot+2024-02-03+at+3.23.48+PM.png?format=500w)
-![PXL_20240223_223031101](https://github.com/ecnivo/Recipes/assets/10538710/fdbc5aec-7ffd-455f-927b-df90e6cc04e2)
+![PXL_20250119_235915218](https://github.com/user-attachments/assets/8de6dcd0-75bf-444a-9b70-cfd9c249f326)
