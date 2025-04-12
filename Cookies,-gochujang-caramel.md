@@ -18,7 +18,7 @@ Makes a bunch. Figure it out and report back??
 ## Steps
 1. Mix 15g (1 Tbsp) butter, molasses, 25g (2 Tbsp) white sugar, and gochujang in a small bowl until smooth.
 1. In a large (hint: stand mixer) bowl, cream remaining butter and sugar. 
-1. Add sugar, egg, salt, cinnamon, and vanilla. Mix.
+1. Add egg, salt, cinnamon, and vanilla. Mix.
 1. Add baking soda and flour.
 1. Refrigerate dough for 15-20 minutes.
 1. Preheat oven at this time to 350F. Line baking sheets.
