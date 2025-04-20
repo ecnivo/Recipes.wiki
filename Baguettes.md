@@ -35,3 +35,6 @@ Pizza stone, or baking steel, or similar.
 17. Remove water-pan (**caution!**), and lower temperature to 450F. Bake 10 more minutes. (add 5 minutes if non-convection).
 18. Remove loaves with oven mitts from pizza stone, and remove from al-foil while still warm. Let loaves cool on a rack.
 19. Using sawing motion and serrated knife, slice loaves as desired.
+
+## Gallery
+![IMG_2673](https://github.com/user-attachments/assets/9d45af25-7d59-4cb4-8e6c-34d95a1dbcdd)
