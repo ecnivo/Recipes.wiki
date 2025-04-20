@@ -3,6 +3,8 @@ _By Victor Vitaly from Taste of Artisan, with portion change by me_
 
 Makes 2 baguettes.
 
+**Reminder: an overnight proof is highly encouraged. Allot a minimum of 4-5 hours for cooking on serving day.**
+
 ## Ingredients
 * 240g water
 * 7g salt (about 4/3 tsp)
