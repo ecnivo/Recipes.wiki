@@ -17,6 +17,7 @@ Cooked, tested, and pretty good. Would make again.
 * u/yellowjacquet's Garlic Eggplant and Crispy Tofu https://www.reddit.com/r/EatCheapAndHealthy/comments/xkc2r6/comment/ipd0d22/
 
 # Mains
+* Kenji's eggs benedict (poached eggs https://www.seriouseats.com/sous-vide-soft-poached-eggs and hollandaise https://www.seriouseats.com/foolproof-2-minute-hollandaise-recipe)
 * Kenji's shakshuka https://www.seriouseats.com/shakshuka-north-african-shirred-eggs-tomato-pepper-recipe
 * Kenji's halal-cart chicken / Shawarma chicken https://www.seriouseats.com/serious-eats-halal-cart-style-chicken-and-rice-white-sauce-recipe
 * Kenji's garlic shrimp https://www.seriouseats.com/spanish-style-garlic-shrimp-gambas-al-ajillo-recipe
