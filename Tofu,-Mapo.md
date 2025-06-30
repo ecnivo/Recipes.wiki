@@ -1,6 +1,6 @@
 _Inspired by Woks of Life, with mods by me_
 
-Serves 2.
+For 4. Serve with rice.
 
 ## Ingredients
 * 1/2 lb ground pork
