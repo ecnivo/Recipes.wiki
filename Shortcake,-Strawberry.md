@@ -32,3 +32,6 @@ Biscuits
 1. Arrange biscuits on the prepared sheet. Brush tops with egg white and sprinkle evenly with remaining 1 teaspoon sugar. Bake biscuits until golden brown, 10 to 12 minutes, rotating sheet halfway through baking. Transfer biscuits to wire rack and let cool for 15 minutes.
 1. While it's baking, make whipped cream, to peaks.
 1. To assemble, cut each biscuit in half like a hamburger bun. Spoon strawberries over each bottom, dollop with whipped cream, and cap with biscuit tops. Serve immediately.
+
+## Notes
+Fresh blueberries, raspberries, or halved blackberries can be substituted for some or all of the strawberries. Fresh fruit is key to the success of these shortcakes; do not substitute frozen strawberries. The whipped cream in this recipe can be refrigerated in a fine-mesh strainer set over a small bowl, wrapped tightly with plastic wrap, for up to 8 hours.
