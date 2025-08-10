@@ -21,7 +21,8 @@ For the filling –
 
 
 ## Method
-1. Make the pastry. Combine the flour, salt, and water. Cover and leave to rest for 30 minutes. This resting stage replaces the kneading process.
+### Pastry
+1. Combine the flour, salt, and water. Cover and leave to rest for 30 minutes. This resting stage replaces the kneading process.
 1. Heavily dust the table and the dough with flour. Roll the dough out to a large square.
 1. Brush 2/3 of the dough with the softened butter. Fold the 1/3 of plain dough over and then cover it with the remaining 1/3 of buttered pastry. We have the first three layers of our pastry.
 1. Roll the pastry out again as much as you can. It will resist at this point and if you are struggling, then you can leave it to rest for a few minutes before continuing.
@@ -29,7 +30,7 @@ For the filling –
 1. Wrap the pastry in clingfilm and refrigerate for 30 minutes.
 1. Roll it out to a large square. This time brush the whole surface with butter. Trim the very top and bottom of the pastry and then roll it up into a tight log. Pinch the seam together at the end. Many more layers have been created.
 1. Wrap in clingfilm and refrigerate until it has set. It took around 1 hour for me. You can leave it in the fridge for a few days even.
----
+### Custard
 1. Make the custard mix. In a small bowl whisk the 20g plain flour with the 30g milk to a smooth paste. Leave on the side.
 1. Combine the 120g milk with the vanilla paste in a pan and bring up to a boil.
 1. Pour the hot milk over the flour/milk paste and whisk until smooth.
@@ -38,10 +39,12 @@ For the filling –
 1. Once you are ready to bake pre-heat the oven to 250C (482F) fan off. **Make sure it is well pre-heated for at least 30 minutes. If you have a baking stone or steel, then I would suggest using it.** A thick base will ensure that the bottom bakes properly.
 1. ~~Brush the muffin tin with butter.~~ Trim the edges of the pastry log and cut the pastry into 12 equal pieces.
 1. Place the pieces in the muffin tray. Gently press the pastry down and out sideways using your thumbs. You want the bottom to be as thin as possible and the sides to be nice and even. The pastry should cover the whole surface of the muffin mould.
-1. Pour the custard mix into the pastry cases and bake for 10 – 12 minutes until the surface of the custard has slightly burned and the sides of the pastry look golden brown. **Phoenix and I have determined that bumping bake time to 16-24 minutes, depending on  darkness desired, may be necessary. Note from 20 May 2024: 16-20 minutes at 485F with premade tart shells that've been defrosted worked fantastic, without the tops getting browned at all.**
+1. Pour the custard mix into the pastry cases and bake for 10 – 12 minutes until the surface of the custard has slightly burned and the sides of the pastry look golden brown. 
+<br></br>**16-20 minutes at 485F with premade tart shells that've been defrosted worked fantastic, without the tops getting browned at all.**
+
 1. Remove from the muffin tin, leave to cool down; Enjoy with a dusting of icing sugar and cinnamon alongside a black coffee.
 
-## Phoenix Notes
+## Phoenix's Notes
 - Don't over fill, it'll spill
 - don't butter the tin it'll be too soft
 - Place pizza stone AND the rack on the 2nd lowest (NOT lowest) spot AND set it to the side of the rack so heat can rise. Set oven to 500F NOT broil (wont get hot enough) -> preheat until oven thermometer passes 500F
