@@ -1,4 +1,4 @@
-_By Allison Chen, adapted fr om Claire Saffitz_
+_By Allison Chen, adapted from Claire Saffitz_
 
 Makes one cake, 8-in; serves 10-12.
 
