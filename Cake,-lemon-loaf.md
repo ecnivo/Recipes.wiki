@@ -2,6 +2,10 @@ _By Ricardo Cuisine_
 
 Makes one loaf.
 
+### Experimentation:
+Maybe add some salt? 
+Or double poppy seeds?
+
 ## Ingredients
 * 1 3/4 cups (265 g) unbleached all-purpose flour
 * 1 tbsp poppy seeds
