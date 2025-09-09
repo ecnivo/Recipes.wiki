@@ -45,3 +45,7 @@ Syrup:
 
 ### Notes
 This pie is excellent, if not better, 12 to 24 hours after it is made. Store at room temperature, covered with plastic wrap or foil, for up to 3 days.
+
+## Gallery
+![PXL_20250627_223300182](https://github.com/user-attachments/assets/4d5a4b3d-1fcb-4ece-97b8-b3f8bc646d5b)
+![PXL_20250627_231003228](https://github.com/user-attachments/assets/307c54ca-65ca-4231-bd4f-6da593fcdbe2)
