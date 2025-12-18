@@ -37,6 +37,7 @@ Cooked, tested, and pretty good. Would make again.
 * WOL's beef onion stir fry https://thewoksoflife.com/beef-onion-stir-fry/#recipe
 * WOL's pork and glass noodle soup https://thewoksoflife.com/glass-noodles-pork-napa-cabbage/#recipe
 * WOL's instant pot braised pork belly https://thewoksoflife.com/instant-pot-pork-belly/ (incr cook time to 30-40 minutes, plus natural release)
+* WOL's lo mein https://thewoksoflife.com/chicken-lo-mein/#recipe (caution, use a non-stick or well seasoned pan)
 * JOC's grilled saury https://www.justonecookbook.com/grilled-sanma/
 * JOC's japchae https://www.justonecookbook.com/japchae/
 * JOC's Miso chicken marinade https://www.justonecookbook.com/garlic-miso-chicken-wings/
