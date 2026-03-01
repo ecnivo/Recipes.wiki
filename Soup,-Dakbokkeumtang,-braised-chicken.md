@@ -16,9 +16,6 @@ Serves 4.
 * 2 green onions
 * 2 green chili peppers (optional)
 
-## Special Equipment
-Pizza stone, or baking steel, or similar.
-
 ## Steps
 1. Start rice if serving with.
 1. Cut chicken into bite sized pieces, you can leave the skin and bones on
