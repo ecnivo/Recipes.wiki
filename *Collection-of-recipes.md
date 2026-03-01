@@ -24,6 +24,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's garlic shrimp https://www.seriouseats.com/spanish-style-garlic-shrimp-gambas-al-ajillo-recipe
 * Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
 * Kenji's chicken chile verde https://www.seriouseats.com/pressure-cooker-fast-and-easy-chicken-chile-verde-recipe
+* Kenji's baked mushroom/sausage pasta https://www.seriouseats.com/cast-iron-cooking-crispy-baked-pasta-mushrooms-sausage-parmesan-cream-sauce-recipe (can sub sausage for ground pork and seasoning)
 * Maangchi's Sundubu (tofu soup) https://www.maangchi.com/recipe/haemul-sundubu-jjigae
 * Serious Eats' shepherd's pie https://www.seriouseats.com/shepherds-pie-beef-lamb-recipe
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
