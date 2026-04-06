@@ -5,8 +5,10 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
 * Kenji's coleslaw https://www.seriouseats.com/creamy-cole-slaw
 * Kenji's mushroom soup https://www.seriouseats.com/easy-creamy-mushroom-soup-quick
+* Kenji's broccoli cheddar soup https://www.seriouseats.com/broccoli-cheddar-cheese-soup-food-lab-recipe
 * Maangchi's Oi-muchim (cucumber salad) https://www.maangchi.com/recipe/oi-muchim
 * Maangchi's Kimchi https://www.maangchi.com/recipe/tongbaechu-kimchi
+* Maangchi's Sundubu (tofu soup) https://www.maangchi.com/recipe/haemul-sundubu-jjigae
 * Serious Eats' ham and bean soup https://www.seriouseats.com/ham-and-bean-soup-recipe-5221025
 * Serious Eats' cucumber-peanut salad https://www.seriouseats.com/cucumber-peanut-salad-recipe-11761140
 * Serious Eats' ham and cheese scones https://www.seriouseats.com/ham-and-cheese-scones-recipe
@@ -25,7 +27,6 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's whole pork shoulder https://www.seriouseats.com/ultra-crispy-slow-roasted-pork-shoulder-recipe
 * Kenji's chicken chile verde https://www.seriouseats.com/pressure-cooker-fast-and-easy-chicken-chile-verde-recipe
 * Kenji's baked mushroom/sausage pasta https://www.seriouseats.com/cast-iron-cooking-crispy-baked-pasta-mushrooms-sausage-parmesan-cream-sauce-recipe (can sub sausage for ground pork and seasoning)
-* Maangchi's Sundubu (tofu soup) https://www.maangchi.com/recipe/haemul-sundubu-jjigae
 * Serious Eats' shepherd's pie https://www.seriouseats.com/shepherds-pie-beef-lamb-recipe
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
 * WOL's dan dan mian https://thewoksoflife.com/dan-dan-noodles/#recipe
