@@ -17,27 +17,20 @@ One "[Bread, Milk (The Useful One)](https://github.com/ecnivo/Recipes/wiki/Bread
 Red bean paste:
 
 1. Wash and rinse the red beans.
-2. Cook them on "high" in a slow cooker for 2-3 hours. Alternatively, use the lowest power setting on the stove. Cook until softened. 
-3. When the beans are done, drain and let rest.
+1. Cook them on "high" in a slow cooker for 2-3 hours. Alternatively, use the lowest power setting on the stove. Cook until softened. 
+1. When the beans are done, drain and let rest.
 
-At this point, you should be making the dough (see below). 
+At this point, you should be making the dough (see other recipe). 
 
-4. Bean paste recipe continues. Throw beans, butter, and sugar into blender, then blend until smooth.
-5. If it's not "paste-y" enough, heat the remaining mixture over low heat, stirring. 
-6. Let cool when done.
-
-Make the dough: 
-
-4. Mix the cream, egg, sugar, flour, yeast, and salt. Knead. Extra flour may be needed, but the dough should be nice and supple, not sticky.
-5. Proof for 1 hour, to 1.5x size.
+1. Throw beans, butter, and sugar into blender, then blend until smooth.
+1. If it's not "paste-y" enough, heat the remaining mixture over low heat, stirring. 
+1. Let cool when done.
 
 Assembly:
 
-6. Grease two loaf pans, and line with parchment.
-7. On a lightly floured surface, roll out dough into large sheet, and laminate red bean paste in between. Cut into three strips, braid, and place inside loaf pans.
-8. Proof another hour. Preheat 350F.
-9. Egg wash, then bake 30-40 minutes (non-convection)
-10. Let cool, cut!
+1. Grease two loaf pans, and line with parchment.
+1. On a lightly floured surface, roll out dough into large sheet, and laminate red bean paste in between. Cut into three strips, braid, and place inside loaf pans.
+1. Resume bread recipe
 
 ![](https://i.imgur.com/5hP8BBe.png)
 ![](https://i.imgur.com/3gFOseI.jpg)
