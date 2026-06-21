@@ -45,3 +45,6 @@ TO MAKE THE VEGETABLES:
 1. Place parchment paper over the top of the vegetables and bake for 30 minutes. Remove the parchment paper and bake for another 30 minutes.
 1. Take a small portion out and place delicately in the middle of a plate. Mix the piperade you set aside with the olive oil and vinegar. Drizzle the vinaigrette around the ratatouille stack, and sprinkle parsley leaves around the plate. 
 1. Cut 1-inch lengths of chives and place one on top of each stack. Serve to the harshest critic you know.
+
+## Gallery
+<img width="588" height="420" alt="17820689337497292014803949075474" src="https://github.com/user-attachments/assets/750182db-010e-47f7-a7d9-ec5450b711a8" />
