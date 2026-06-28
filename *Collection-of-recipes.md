@@ -4,6 +4,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's buttermilk biscuits https://www.seriouseats.com/the-food-lab-buttermilk-biscuits-recipe
 * Kenji's mac and cheese https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe
 * Kenji's coleslaw https://www.seriouseats.com/creamy-cole-slaw
+* Kenji's potato-leek soup https://www.seriouseats.com/best-potato-leek-soup-recipe (add some bacon crisps!)
 * Kenji's mushroom soup https://www.seriouseats.com/easy-creamy-mushroom-soup-quick
 * Kenji's broccoli cheddar soup https://www.seriouseats.com/broccoli-cheddar-cheese-soup-food-lab-recipe
 * Maangchi's Oi-muchim (cucumber salad) https://www.maangchi.com/recipe/oi-muchim
