@@ -20,5 +20,7 @@ Cast iron skillet or griddle + rubber spatula + fish spatula
 
 ## Specific kitchen notes
 
-If using cast iron, use heat #3 for both preheating and cooking. If griddle, use heat #5 on the lower left and #4 on the upper left.
+If using cast iron, use heat #4 for the upper (small) burner and #2 for the lower (large, full size) burner 
+
+use heat #3 for both preheating and cooking. If griddle, use heat #5 on the lower left and #4 on the upper left.
 ![](https://cdn.discordapp.com/attachments/1021471081250443354/1068220507998126090/PXL_20230126_172514262.jpg)
