@@ -29,6 +29,7 @@ Cooked, tested, and pretty good. Would make again.
 * Kenji's chicken chile verde https://www.seriouseats.com/pressure-cooker-fast-and-easy-chicken-chile-verde-recipe
 * Kenji's baked mushroom/sausage pasta https://www.seriouseats.com/cast-iron-cooking-crispy-baked-pasta-mushrooms-sausage-parmesan-cream-sauce-recipe (can sub sausage for ground pork and seasoning)
 * Serious Eats' shepherd's pie https://www.seriouseats.com/shepherds-pie-beef-lamb-recipe
+* WOL's chicken cold noodles https://thewoksoflife.com/cold-noodles-with-shredded-chicken/#recipe (add sesame, sous vide the chicken instead of poaching)
 * WOL's canto-style pork bone soup https://thewoksoflife.com/chinese-pork-bone-soup-with-tomatoes-potatoes-corn/#recipe (do it in a pressure cooker)
 * WOL's dan dan mian https://thewoksoflife.com/dan-dan-noodles/#recipe
 * WOL's hot pots https://thewoksoflife.com/hot-pot/#recipe and https://thewoksoflife.com/tomato-hot-pot-beef/#recipe
