@@ -29,4 +29,5 @@ Sauce:
 1. Cook the chicken. Option A: poach. Let the chicken come to room temp on the counter for 1h. Boil a pot of water, enough to cover the chicken. Submerge the chicken, ginger, and scallion, bring the water back to a boil. Shut off heat, cover with a lid, and let sit for 20-25 minutes. Option B: sous vide. Vacuum seal chicken, scallion, and ginger. Sous vide for 2h at 145F.
 1. In the meantime, make noodles. Don't overcook, a springy texture is desired. Drain and rinse under cold water. Toss with 1 tsp sesame oil. 
 1. Make sauce by combining ingredients and whisking to emulsify. 
+1. Shred chicken with forks or stand mixer. 
 1. Assemble: noodles, shredded chicken, julienned cucumber, bean sprouts, and iceberg. Top with sauce, scallion and cilantro.
