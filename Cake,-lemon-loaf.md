@@ -3,12 +3,11 @@ _By Ricardo Cuisine_
 Makes one loaf.
 
 ### Experimentation:
-Maybe add some salt? 
-Or double poppy seeds?
+Uhh 1h at 350 / convection was not enough to solidify the innards 
 
 ## Ingredients
 * 1 3/4 cups (265 g) unbleached all-purpose flour
-* 1 tbsp poppy seeds
+* 2 tbsp poppy seeds
 * 2 tsp baking powder
 * 1/2 cup (115 g) unsalted butter, softened
 * 1 1/4 cups (265 g) sugar
@@ -30,7 +29,7 @@ Glaze:
 1. Add the eggs and beat until smooth. 
 1. Stir in the dry ingredients alternately with the lemon juice and milk. 
 1. Spoon the batter into the prepared pan.
-1. Bake for 1h+20m (or 1h+0m to 1h+10m, convection) or until a toothpick inserted into the centre of the cake comes out clean. 
+1. Bake for 1h+20m or until a toothpick inserted into the centre of the cake comes out clean. 
 1. Let cool completely on a wire rack before unmoulding.
 ---
 1. Whisk together lemon juice and icing sugar to make glaze. 
