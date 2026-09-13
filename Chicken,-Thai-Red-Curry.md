@@ -3,14 +3,18 @@ https://thewoksoflife.com/red-curry-chicken/#recipe
 
 Serves two
 
+## Experimentation
+Add lemongrass paste or fresh??
+
 ## Ingredients
 * 4 boneless skinless chicken thighs, about 1lb (optional: substitute with tofu patted dry and cut into 1cm thick pads)
 * 2-4 cloves garlic, minced
 * 2 slices ginger, thinly julienned
 * 2 Tsp Thai red curry paste
 * 1 cup coconut cream, vitreous liquid (sort of like coconut milk) separated
-* Vegetables: baby bok choy (halved), bell pepper (cut to 0.5cm width strips), zucchini (cut into medallions), etc.
-* Cilantro/scallion for garnish
+* 2 tsp fish sauce
+* Vegetables: baby bok choy (halved), bell pepper (cut to 0.5cm width strips), zucchini (cut into medallions), green beans, etc.
+* Cilantro/scallion/red chili slices for garnish
 * Rice for serving
 
 ## Steps
