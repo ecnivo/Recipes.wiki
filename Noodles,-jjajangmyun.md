@@ -16,6 +16,7 @@ Serves 2.
 * 2 tbsp cold water
 * 2 tbsp sugar
 * 1 egg
+* Noodles
 
 ## Steps
 Black bean sauce
