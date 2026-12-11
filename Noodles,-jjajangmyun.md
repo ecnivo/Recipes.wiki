@@ -37,6 +37,9 @@ Noodles
 1. Cook the noodles 80% of the way! I like it al dente because it’s a nice slurpy texture. I cook it in boiling water for five minutes. 
 1. Cold shock the noodles in ice water. Rinse off any excess starch on the noodles. This process also helps firm up the noodles.
 
+Serve
+1. Fry up the egg and serve atop
+
 ## Gallery
 <img width="1200" height="1200" alt="image_26772f5b149d8b74" src="https://github.com/user-attachments/assets/44956923-c1c1-4491-8e3f-8173d02240fe" />
 
